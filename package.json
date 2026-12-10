@@ -1,0 +1,20 @@
+{
+  "name": "jebe-word",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node tests/engine.check.js && node tests/golden.check.js --strict && node tests/hard.check.js && node tests/benchmark.check.js",
+    "test:stress": "node tests/stress.check.js",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  },
+  "dependencies": {
+    "compromise": "^14.21.0"
+  }
+}

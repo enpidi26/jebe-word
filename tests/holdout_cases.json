@@ -1,0 +1,70 @@
+{
+  "description": "Holdout cases: authored after the grammar/form fixes were finished. The engine was not tuned on these inputs; results are measured once and reported as-is. Targets are non-exhaustive: an alternative grammatical opposite or a safe hold with a reason is acceptable where noted.",
+  "sentence": {
+    "holdout-imperative-denegation": [
+      ["Do not touch the wire.", ["Touch the wire."]],
+      ["Don't drop the anchor.", ["Drop the anchor."]],
+      ["Please do not ignore the sign.", ["Please ignore the sign."]]
+    ],
+    "holdout-have-to": [
+      ["She has to report early.", ["She does not have to report early."]],
+      ["They do not have to pay.", ["They have to pay."]],
+      ["I have to finish this.", ["I do not have to finish this."]],
+      ["He has to stay inside.", ["He does not have to stay inside."]]
+    ],
+    "holdout-used-to": [
+      ["She used to drive to work.", ["She did not use to drive to work."]],
+      ["They did not use to argue.", ["They used to argue."]],
+      ["He used to live somewhere nearby.", ["He did not use to live anywhere nearby."]]
+    ],
+    "holdout-none-of": [
+      ["Some of the milk is fresh.", ["None of the milk is fresh."]],
+      ["Some of the guests arrived early.", ["None of the guests arrived early."]],
+      ["Some of the cups are full.", ["None of the cups are full."]]
+    ],
+    "holdout-comparatives": [
+      ["This road is wider.", ["This road is narrower."]],
+      ["Today is colder.", ["Today is warmer."]],
+      ["There are fewer cars now.", ["There are more cars now."]],
+      ["This task is simpler.", ["This task is harder.", "This task is more complicated."]]
+    ],
+    "holdout-adverbs": [
+      ["He answered correctly.", ["He answered incorrectly."]],
+      ["She works carefully.", ["She works carelessly."]]
+    ],
+    "holdout-perfect-questions": [
+      ["Has the snow melted?", ["Has the snow frozen?"]],
+      ["Have the prices dropped?", ["Have the prices risen?"]]
+    ],
+    "holdout-separated-particles": [
+      ["He turned the radio down.", ["He turned the radio up."]],
+      ["She put the book down.", ["She picked the book up.", "She picked up the book."]]
+    ],
+    "holdout-irregular-past": [
+      ["The temperature rose.", ["The temperature fell."]],
+      ["The sun set.", ["The sun rose."]],
+      ["She took the keys.", ["She gave the keys."]]
+    ],
+    "holdout-light-context": [
+      ["The rain was light.", ["The rain was heavy."]],
+      ["The workload is light.", ["The workload is heavy."]]
+    ],
+    "holdout-idioms": [
+      ["She kept an eye on the clock.", ["She lost track of the clock."]],
+      ["He told a lie.", ["He told the truth."]]
+    ],
+    "holdout-should-hold": [
+      ["The bank is near the river.", null],
+      ["She kept an eye out for delays.", null],
+      ["He ran into an old friend.", null]
+    ]
+  },
+  "word": [
+    ["successes", ["failures"]],
+    ["lives", ["deaths"]],
+    ["wins", ["losses"]],
+    ["arrivals", ["departures"]],
+    ["ancient", "modern"],
+    ["generous", "stingy"]
+  ]
+}

@@ -1,0 +1,5754 @@
+{
+  "description": "Hand-curated opposite pairs. This file always wins over WordNet. Edit freely; no code changes needed. 'pairs' maps a word to its part of speech (a=adjective, v=verb, n=noun, r=adverb, x=function word/other) and its opposites. 'phrases' maps multi-word expressions. 'idioms' are never flipped word-by-word. 'bounded' lists pairs where NOT X plainly means the opposite (dead/alive); the engine may replace 'not dead' with 'alive'.",
+  "pairs": {
+    "able": {
+      "a": [
+        "unable"
+      ]
+    },
+    "above": {
+      "x": [
+        "below"
+      ]
+    },
+    "absence": {
+      "n": [
+        "presence"
+      ]
+    },
+    "absent": {
+      "a": [
+        "present"
+      ]
+    },
+    "accelerate": {
+      "v": [
+        "decelerate"
+      ]
+    },
+    "accept": {
+      "v": [
+        "reject",
+        "refuse"
+      ]
+    },
+    "accidental": {
+      "a": [
+        "intentional"
+      ]
+    },
+    "accidentally": {
+      "r": [
+        "deliberately"
+      ]
+    },
+    "accurate": {
+      "a": [
+        "inaccurate"
+      ]
+    },
+    "acidic": {
+      "a": [
+        "alkaline"
+      ]
+    },
+    "activate": {
+      "v": [
+        "deactivate"
+      ]
+    },
+    "add": {
+      "v": [
+        "remove"
+      ]
+    },
+    "adequate": {
+      "a": [
+        "inadequate"
+      ]
+    },
+    "admit": {
+      "v": [
+        "deny"
+      ]
+    },
+    "adore": {
+      "v": [
+        "despise"
+      ]
+    },
+    "adult": {
+      "n": [
+        "child"
+      ]
+    },
+    "advance": {
+      "v": [
+        "retreat"
+      ]
+    },
+    "advantage": {
+      "n": [
+        "disadvantage"
+      ]
+    },
+    "adversity": {
+      "n": [
+        "prosperity"
+      ]
+    },
+    "affluent": {
+      "a": [
+        "destitute"
+      ]
+    },
+    "after": {
+      "x": [
+        "before"
+      ]
+    },
+    "against": {
+      "x": [
+        "for"
+      ]
+    },
+    "agree": {
+      "v": [
+        "disagree"
+      ]
+    },
+    "agreement": {
+      "n": [
+        "disagreement"
+      ]
+    },
+    "alive": {
+      "a": [
+        "dead"
+      ]
+    },
+    "all": {
+      "x": [
+        "none"
+      ]
+    },
+    "allow": {
+      "v": [
+        "forbid"
+      ]
+    },
+    "already": {
+      "x": [
+        "not yet"
+      ]
+    },
+    "altruistic": {
+      "a": [
+        "selfish"
+      ]
+    },
+    "always": {
+      "r": [
+        "never"
+      ]
+    },
+    "analog": {
+      "a": [
+        "digital"
+      ]
+    },
+    "ancient": {
+      "a": [
+        "modern"
+      ]
+    },
+    "and": {
+      "x": [
+        "or"
+      ]
+    },
+    "angel": {
+      "n": [
+        "devil"
+      ]
+    },
+    "angry": {
+      "a": [
+        "calm"
+      ]
+    },
+    "answer": {
+      "n": [
+        "question"
+      ]
+    },
+    "any": {
+      "x": [
+        "none"
+      ]
+    },
+    "apart": {
+      "x": [
+        "together"
+      ]
+    },
+    "appear": {
+      "v": [
+        "disappear"
+      ]
+    },
+    "appropriate": {
+      "a": [
+        "inappropriate"
+      ]
+    },
+    "approval": {
+      "n": [
+        "disapproval"
+      ]
+    },
+    "approve": {
+      "v": [
+        "disapprove"
+      ]
+    },
+    "approximate": {
+      "a": [
+        "exact"
+      ]
+    },
+    "arrival": {
+      "n": [
+        "departure"
+      ]
+    },
+    "arrive": {
+      "v": [
+        "depart",
+        "leave"
+      ]
+    },
+    "arrogant": {
+      "a": [
+        "humble"
+      ]
+    },
+    "artificial": {
+      "a": [
+        "natural"
+      ]
+    },
+    "ascend": {
+      "v": [
+        "descend"
+      ]
+    },
+    "ashamed": {
+      "a": [
+        "proud"
+      ]
+    },
+    "ask": {
+      "v": [
+        "answer"
+      ]
+    },
+    "asleep": {
+      "a": [
+        "awake"
+      ]
+    },
+    "attach": {
+      "v": [
+        "detach"
+      ]
+    },
+    "attack": {
+      "v": [
+        "defend"
+      ]
+    },
+    "attractive": {
+      "a": [
+        "repulsive"
+      ]
+    },
+    "audible": {
+      "a": [
+        "inaudible"
+      ]
+    },
+    "aunt": {
+      "n": [
+        "uncle"
+      ]
+    },
+    "authentic": {
+      "a": [
+        "counterfeit"
+      ]
+    },
+    "automatic": {
+      "a": [
+        "manual"
+      ]
+    },
+    "available": {
+      "a": [
+        "unavailable"
+      ]
+    },
+    "awake": {
+      "a": [
+        "asleep"
+      ]
+    },
+    "aware": {
+      "a": [
+        "unaware"
+      ]
+    },
+    "awful": {
+      "a": [
+        "wonderful",
+        "great"
+      ]
+    },
+    "back": {
+      "n": [
+        "front"
+      ]
+    },
+    "backward": {
+      "r": [
+        "forward"
+      ]
+    },
+    "backwards": {
+      "r": [
+        "forwards"
+      ]
+    },
+    "bad": {
+      "a": [
+        "good"
+      ]
+    },
+    "badly": {
+      "r": [
+        "well"
+      ]
+    },
+    "beautiful": {
+      "a": [
+        "ugly"
+      ]
+    },
+    "before": {
+      "x": [
+        "after"
+      ]
+    },
+    "begin": {
+      "v": [
+        "end"
+      ]
+    },
+    "beginning": {
+      "n": [
+        "end"
+      ]
+    },
+    "behind": {
+      "x": [
+        "in front of"
+      ]
+    },
+    "below": {
+      "x": [
+        "above"
+      ]
+    },
+    "bend": {
+      "v": [
+        "straighten"
+      ]
+    },
+    "benevolent": {
+      "a": [
+        "malevolent"
+      ]
+    },
+    "big": {
+      "a": [
+        "small"
+      ]
+    },
+    "birth": {
+      "n": [
+        "death"
+      ]
+    },
+    "bitter": {
+      "a": [
+        "sweet"
+      ]
+    },
+    "black": {
+      "a": [
+        "white"
+      ]
+    },
+    "blame": {
+      "v": [
+        "praise"
+      ]
+    },
+    "blessing": {
+      "n": [
+        "curse"
+      ]
+    },
+    "blunt": {
+      "a": [
+        "sharp"
+      ]
+    },
+    "bold": {
+      "a": [
+        "timid"
+      ]
+    },
+    "boring": {
+      "a": [
+        "funny",
+        "interesting"
+      ]
+    },
+    "both": {
+      "x": [
+        "neither"
+      ]
+    },
+    "bottom": {
+      "n": [
+        "top"
+      ]
+    },
+    "boy": {
+      "n": [
+        "girl"
+      ]
+    },
+    "brave": {
+      "a": [
+        "cowardly",
+        "timid"
+      ]
+    },
+    "bravery": {
+      "n": [
+        "cowardice"
+      ]
+    },
+    "break": {
+      "v": [
+        "fix",
+        "repair"
+      ]
+    },
+    "bright": {
+      "a": [
+        "dark",
+        "dull"
+      ]
+    },
+    "brother": {
+      "n": [
+        "sister"
+      ]
+    },
+    "build": {
+      "v": [
+        "destroy"
+      ]
+    },
+    "burn": {
+      "v": [
+        "extinguish"
+      ]
+    },
+    "buy": {
+      "v": [
+        "sell"
+      ]
+    },
+    "calm": {
+      "a": [
+        "angry"
+      ]
+    },
+    "capable": {
+      "a": [
+        "incapable"
+      ]
+    },
+    "careful": {
+      "a": [
+        "careless"
+      ]
+    },
+    "carefully": {
+      "r": [
+        "carelessly"
+      ]
+    },
+    "carelessly": {
+      "r": [
+        "carefully"
+      ]
+    },
+    "catch": {
+      "v": [
+        "miss",
+        "release"
+      ]
+    },
+    "cause": {
+      "n": [
+        "effect"
+      ]
+    },
+    "cautious": {
+      "a": [
+        "reckless"
+      ]
+    },
+    "certain": {
+      "a": [
+        "uncertain"
+      ]
+    },
+    "cheap": {
+      "a": [
+        "expensive"
+      ]
+    },
+    "cheerful": {
+      "a": [
+        "gloomy"
+      ]
+    },
+    "child": {
+      "n": [
+        "adult"
+      ]
+    },
+    "clean": {
+      "a": [
+        "dirty"
+      ]
+    },
+    "clear": {
+      "a": [
+        "vague",
+        "cloudy"
+      ]
+    },
+    "clever": {
+      "a": [
+        "stupid"
+      ]
+    },
+    "close": {
+      "v": [
+        "open"
+      ]
+    },
+    "cloudy": {
+      "a": [
+        "sunny"
+      ]
+    },
+    "cold": {
+      "a": [
+        "hot"
+      ]
+    },
+    "combine": {
+      "v": [
+        "separate"
+      ]
+    },
+    "comedy": {
+      "n": [
+        "tragedy"
+      ]
+    },
+    "comfort": {
+      "n": [
+        "discomfort"
+      ]
+    },
+    "comfortable": {
+      "a": [
+        "uncomfortable"
+      ]
+    },
+    "complete": {
+      "a": [
+        "incomplete"
+      ]
+    },
+    "complicate": {
+      "v": [
+        "simplify"
+      ]
+    },
+    "complicated": {
+      "a": [
+        "simple"
+      ]
+    },
+    "compliment": {
+      "v": [
+        "insult"
+      ]
+    },
+    "concave": {
+      "a": [
+        "convex"
+      ]
+    },
+    "conceal": {
+      "v": [
+        "reveal"
+      ]
+    },
+    "concrete": {
+      "a": [
+        "abstract"
+      ]
+    },
+    "confirm": {
+      "v": [
+        "deny"
+      ]
+    },
+    "connect": {
+      "v": [
+        "disconnect"
+      ]
+    },
+    "consistent": {
+      "a": [
+        "inconsistent"
+      ]
+    },
+    "consume": {
+      "v": [
+        "produce"
+      ]
+    },
+    "continue": {
+      "v": [
+        "stop",
+        "quit"
+      ]
+    },
+    "contract": {
+      "v": [
+        "expand"
+      ]
+    },
+    "convenient": {
+      "a": [
+        "inconvenient"
+      ]
+    },
+    "converge": {
+      "v": [
+        "diverge"
+      ]
+    },
+    "cool": {
+      "v": [
+        "heat",
+        "warm"
+      ]
+    },
+    "correct": {
+      "a": [
+        "wrong"
+      ]
+    },
+    "correctly": {
+      "r": [
+        "incorrectly"
+      ]
+    },
+    "courage": {
+      "n": [
+        "cowardice",
+        "fear"
+      ]
+    },
+    "cover": {
+      "v": [
+        "expose",
+        "uncover"
+      ]
+    },
+    "cowardice": {
+      "n": [
+        "courage"
+      ]
+    },
+    "cowardly": {
+      "a": [
+        "brave"
+      ]
+    },
+    "create": {
+      "v": [
+        "destroy"
+      ]
+    },
+    "creation": {
+      "n": [
+        "destruction"
+      ]
+    },
+    "credible": {
+      "a": [
+        "incredible"
+      ]
+    },
+    "credit": {
+      "n": [
+        "debit"
+      ]
+    },
+    "criticism": {
+      "n": [
+        "praise"
+      ]
+    },
+    "criticize": {
+      "v": [
+        "praise"
+      ]
+    },
+    "crooked": {
+      "a": [
+        "straight"
+      ]
+    },
+    "cruel": {
+      "a": [
+        "kind"
+      ]
+    },
+    "cry": {
+      "v": [
+        "laugh"
+      ]
+    },
+    "curious": {
+      "a": [
+        "indifferent"
+      ]
+    },
+    "curly": {
+      "a": [
+        "straight"
+      ]
+    },
+    "curse": {
+      "n": [
+        "blessing"
+      ]
+    },
+    "damage": {
+      "v": [
+        "repair"
+      ]
+    },
+    "dangerous": {
+      "a": [
+        "safe"
+      ]
+    },
+    "dangerously": {
+      "r": [
+        "safely"
+      ]
+    },
+    "dark": {
+      "a": [
+        "light"
+      ]
+    },
+    "darkness": {
+      "n": [
+        "light"
+      ]
+    },
+    "daughter": {
+      "n": [
+        "son"
+      ]
+    },
+    "dawn": {
+      "n": [
+        "dusk"
+      ]
+    },
+    "day": {
+      "n": [
+        "night"
+      ]
+    },
+    "deactivate": {
+      "v": [
+        "activate"
+      ]
+    },
+    "dead": {
+      "a": [
+        "alive"
+      ]
+    },
+    "death": {
+      "n": [
+        "life",
+        "birth"
+      ]
+    },
+    "debit": {
+      "n": [
+        "credit"
+      ]
+    },
+    "decelerate": {
+      "v": [
+        "accelerate"
+      ]
+    },
+    "decrease": {
+      "n": [
+        "increase"
+      ],
+      "v": [
+        "increase"
+      ]
+    },
+    "deep": {
+      "a": [
+        "shallow"
+      ]
+    },
+    "defeat": {
+      "n": [
+        "victory"
+      ]
+    },
+    "defend": {
+      "v": [
+        "attack"
+      ]
+    },
+    "deflate": {
+      "v": [
+        "inflate"
+      ]
+    },
+    "deficit": {
+      "n": [
+        "surplus"
+      ]
+    },
+    "deliberate": {
+      "a": [
+        "accidental"
+      ]
+    },
+    "deliberately": {
+      "r": [
+        "accidentally"
+      ]
+    },
+    "delicious": {
+      "a": [
+        "disgusting"
+      ]
+    },
+    "deny": {
+      "v": [
+        "admit",
+        "confirm"
+      ]
+    },
+    "depart": {
+      "v": [
+        "arrive"
+      ]
+    },
+    "departure": {
+      "n": [
+        "arrival"
+      ]
+    },
+    "dependent": {
+      "a": [
+        "independent"
+      ]
+    },
+    "deploy": {
+      "v": [
+        "undeploy"
+      ]
+    },
+    "descend": {
+      "v": [
+        "ascend"
+      ]
+    },
+    "despair": {
+      "n": [
+        "hope"
+      ]
+    },
+    "destroy": {
+      "v": [
+        "build",
+        "create"
+      ]
+    },
+    "destruction": {
+      "n": [
+        "creation"
+      ]
+    },
+    "detach": {
+      "v": [
+        "attach"
+      ]
+    },
+    "devil": {
+      "n": [
+        "angel"
+      ]
+    },
+    "different": {
+      "a": [
+        "same"
+      ]
+    },
+    "difficult": {
+      "a": [
+        "easy"
+      ]
+    },
+    "difficulty": {
+      "n": [
+        "ease"
+      ]
+    },
+    "diligent": {
+      "a": [
+        "lazy"
+      ]
+    },
+    "dim": {
+      "a": [
+        "bright"
+      ]
+    },
+    "dirty": {
+      "a": [
+        "clean"
+      ]
+    },
+    "disable": {
+      "v": [
+        "enable"
+      ]
+    },
+    "disadvantage": {
+      "n": [
+        "advantage"
+      ]
+    },
+    "disagree": {
+      "v": [
+        "agree"
+      ]
+    },
+    "disagreement": {
+      "n": [
+        "agreement"
+      ]
+    },
+    "disappear": {
+      "v": [
+        "appear"
+      ]
+    },
+    "disapproval": {
+      "n": [
+        "approval"
+      ]
+    },
+    "disapprove": {
+      "v": [
+        "approve"
+      ]
+    },
+    "discomfort": {
+      "n": [
+        "comfort"
+      ]
+    },
+    "disconnect": {
+      "v": [
+        "connect"
+      ]
+    },
+    "discourage": {
+      "v": [
+        "encourage"
+      ]
+    },
+    "disgusting": {
+      "a": [
+        "delicious"
+      ]
+    },
+    "dishonest": {
+      "a": [
+        "honest"
+      ]
+    },
+    "dislike": {
+      "v": [
+        "like"
+      ]
+    },
+    "disloyal": {
+      "a": [
+        "loyal"
+      ]
+    },
+    "disobedient": {
+      "a": [
+        "obedient"
+      ]
+    },
+    "disobey": {
+      "v": [
+        "obey"
+      ]
+    },
+    "disorder": {
+      "n": [
+        "order"
+      ]
+    },
+    "dissatisfied": {
+      "a": [
+        "satisfied"
+      ]
+    },
+    "distant": {
+      "a": [
+        "near"
+      ]
+    },
+    "divide": {
+      "v": [
+        "unite",
+        "multiply"
+      ]
+    },
+    "divorce": {
+      "v": [
+        "marry"
+      ]
+    },
+    "domestic": {
+      "a": [
+        "foreign"
+      ]
+    },
+    "down": {
+      "x": [
+        "up"
+      ]
+    },
+    "download": {
+      "v": [
+        "upload"
+      ]
+    },
+    "downstairs": {
+      "n": [
+        "upstairs"
+      ]
+    },
+    "downward": {
+      "r": [
+        "upward"
+      ]
+    },
+    "dress": {
+      "v": [
+        "undress"
+      ]
+    },
+    "drop": {
+      "v": [
+        "rise"
+      ]
+    },
+    "drunk": {
+      "a": [
+        "sober"
+      ]
+    },
+    "dry": {
+      "a": [
+        "wet"
+      ]
+    },
+    "dull": {
+      "a": [
+        "bright",
+        "interesting"
+      ]
+    },
+    "durable": {
+      "a": [
+        "fragile"
+      ]
+    },
+    "dusk": {
+      "n": [
+        "dawn"
+      ]
+    },
+    "early": {
+      "r": [
+        "late"
+      ]
+    },
+    "ease": {
+      "n": [
+        "difficulty"
+      ]
+    },
+    "east": {
+      "n": [
+        "west"
+      ]
+    },
+    "easy": {
+      "a": [
+        "difficult"
+      ]
+    },
+    "effect": {
+      "n": [
+        "cause"
+      ]
+    },
+    "either": {
+      "x": [
+        "neither"
+      ]
+    },
+    "elastic": {
+      "a": [
+        "inelastic"
+      ]
+    },
+    "emigrate": {
+      "v": [
+        "immigrate"
+      ]
+    },
+    "empty": {
+      "a": [
+        "full"
+      ]
+    },
+    "enable": {
+      "v": [
+        "disable"
+      ]
+    },
+    "encourage": {
+      "v": [
+        "discourage"
+      ]
+    },
+    "end": {
+      "n": [
+        "beginning",
+        "start"
+      ]
+    },
+    "enemy": {
+      "n": [
+        "friend"
+      ]
+    },
+    "enjoy": {
+      "v": [
+        "hate"
+      ]
+    },
+    "enter": {
+      "v": [
+        "exit",
+        "leave"
+      ]
+    },
+    "entrance": {
+      "n": [
+        "exit"
+      ]
+    },
+    "ephemeral": {
+      "a": [
+        "permanent"
+      ]
+    },
+    "equal": {
+      "a": [
+        "unequal"
+      ]
+    },
+    "even": {
+      "a": [
+        "odd"
+      ]
+    },
+    "every": {
+      "x": [
+        "no"
+      ]
+    },
+    "everybody": {
+      "x": [
+        "nobody"
+      ]
+    },
+    "everyone": {
+      "x": [
+        "no one"
+      ]
+    },
+    "everything": {
+      "x": [
+        "nothing"
+      ]
+    },
+    "everywhere": {
+      "x": [
+        "nowhere"
+      ]
+    },
+    "evil": {
+      "n": [
+        "good"
+      ]
+    },
+    "excellent": {
+      "a": [
+        "terrible"
+      ]
+    },
+    "exciting": {
+      "a": [
+        "boring"
+      ]
+    },
+    "exclude": {
+      "v": [
+        "include"
+      ]
+    },
+    "execute": {
+      "v": [
+        "halt"
+      ]
+    },
+    "exit": {
+      "n": [
+        "entrance"
+      ]
+    },
+    "expand": {
+      "v": [
+        "contract"
+      ]
+    },
+    "expensive": {
+      "a": [
+        "cheap"
+      ]
+    },
+    "expert": {
+      "n": [
+        "novice"
+      ]
+    },
+    "export": {
+      "v": [
+        "import"
+      ]
+    },
+    "expose": {
+      "v": [
+        "conceal"
+      ]
+    },
+    "exterior": {
+      "n": [
+        "interior"
+      ]
+    },
+    "external": {
+      "a": [
+        "internal"
+      ]
+    },
+    "extinguish": {
+      "v": [
+        "burn"
+      ]
+    },
+    "extract": {
+      "v": [
+        "insert"
+      ]
+    },
+    "extrovert": {
+      "n": [
+        "introvert"
+      ]
+    },
+    "fact": {
+      "n": [
+        "fiction"
+      ]
+    },
+    "fail": {
+      "v": [
+        "succeed"
+      ]
+    },
+    "failure": {
+      "n": [
+        "success"
+      ]
+    },
+    "fair": {
+      "a": [
+        "unfair"
+      ]
+    },
+    "fairly": {
+      "r": [
+        "unfairly"
+      ]
+    },
+    "faithful": {
+      "a": [
+        "unfaithful"
+      ]
+    },
+    "fake": {
+      "a": [
+        "genuine",
+        "real"
+      ]
+    },
+    "fall": {
+      "v": [
+        "rise"
+      ]
+    },
+    "false": {
+      "a": [
+        "true"
+      ]
+    },
+    "familiar": {
+      "a": [
+        "unfamiliar"
+      ]
+    },
+    "famous": {
+      "a": [
+        "unknown"
+      ]
+    },
+    "fancy": {
+      "a": [
+        "plain"
+      ]
+    },
+    "fantasy": {
+      "n": [
+        "reality"
+      ]
+    },
+    "far": {
+      "r": [
+        "near"
+      ]
+    },
+    "fast": {
+      "a": [
+        "slow"
+      ]
+    },
+    "fat": {
+      "a": [
+        "thin"
+      ]
+    },
+    "father": {
+      "n": [
+        "mother"
+      ]
+    },
+    "female": {
+      "a": [
+        "male"
+      ]
+    },
+    "fertile": {
+      "a": [
+        "barren"
+      ]
+    },
+    "few": {
+      "x": [
+        "many"
+      ]
+    },
+    "fiction": {
+      "n": [
+        "fact"
+      ]
+    },
+    "fill": {
+      "v": [
+        "empty"
+      ]
+    },
+    "find": {
+      "v": [
+        "lose"
+      ]
+    },
+    "finish": {
+      "v": [
+        "start",
+        "begin"
+      ]
+    },
+    "finite": {
+      "a": [
+        "infinite"
+      ]
+    },
+    "fire": {
+      "v": [
+        "hire"
+      ]
+    },
+    "first": {
+      "a": [
+        "last"
+      ]
+    },
+    "fix": {
+      "v": [
+        "break"
+      ]
+    },
+    "flammable": {
+      "a": [
+        "nonflammable"
+      ]
+    },
+    "flexible": {
+      "a": [
+        "rigid"
+      ]
+    },
+    "float": {
+      "v": [
+        "sink"
+      ]
+    },
+    "fold": {
+      "v": [
+        "unfold"
+      ]
+    },
+    "follow": {
+      "v": [
+        "lead"
+      ]
+    },
+    "follower": {
+      "n": [
+        "leader"
+      ]
+    },
+    "fool": {
+      "n": [
+        "genius"
+      ]
+    },
+    "foolish": {
+      "a": [
+        "wise"
+      ]
+    },
+    "for": {
+      "x": [
+        "against"
+      ]
+    },
+    "forbid": {
+      "v": [
+        "allow"
+      ]
+    },
+    "forget": {
+      "v": [
+        "remember"
+      ]
+    },
+    "formal": {
+      "a": [
+        "informal"
+      ]
+    },
+    "fortunate": {
+      "a": [
+        "unfortunate"
+      ]
+    },
+    "forward": {
+      "r": [
+        "backward"
+      ]
+    },
+    "forwards": {
+      "r": [
+        "backwards"
+      ]
+    },
+    "freeze": {
+      "v": [
+        "melt",
+        "thaw"
+      ]
+    },
+    "falsely": {
+      "r": [
+        "genuinely"
+      ]
+    },
+    "frequently": {
+      "r": [
+        "rarely"
+      ]
+    },
+    "fresh": {
+      "a": [
+        "stale"
+      ]
+    },
+    "friend": {
+      "n": [
+        "enemy"
+      ]
+    },
+    "friendly": {
+      "a": [
+        "unfriendly"
+      ]
+    },
+    "front": {
+      "n": [
+        "back"
+      ]
+    },
+    "frown": {
+      "v": [
+        "smile"
+      ]
+    },
+    "full": {
+      "a": [
+        "empty"
+      ]
+    },
+    "funny": {
+      "a": [
+        "boring"
+      ]
+    },
+    "gather": {
+      "v": [
+        "scatter"
+      ]
+    },
+    "generous": {
+      "a": [
+        "selfish",
+        "parsimonious"
+      ]
+    },
+    "genius": {
+      "n": [
+        "fool"
+      ]
+    },
+    "gentle": {
+      "a": [
+        "harsh"
+      ]
+    },
+    "gently": {
+      "r": [
+        "roughly"
+      ]
+    },
+    "genuinely": {
+      "r": [
+        "falsely"
+      ]
+    },
+    "genuine": {
+      "a": [
+        "fake"
+      ]
+    },
+    "girl": {
+      "n": [
+        "boy"
+      ]
+    },
+    "give": {
+      "v": [
+        "take"
+      ]
+    },
+    "gloomy": {
+      "a": [
+        "cheerful"
+      ]
+    },
+    "good": {
+      "a": [
+        "bad"
+      ]
+    },
+    "goodbye": {
+      "n": [
+        "hello"
+      ]
+    },
+    "gradually": {
+      "r": [
+        "suddenly"
+      ]
+    },
+    "grandfather": {
+      "n": [
+        "grandmother"
+      ]
+    },
+    "grandmother": {
+      "n": [
+        "grandfather"
+      ]
+    },
+    "grateful": {
+      "a": [
+        "ungrateful"
+      ]
+    },
+    "great": {
+      "a": [
+        "awful",
+        "terrible"
+      ]
+    },
+    "grow": {
+      "v": [
+        "shrink"
+      ]
+    },
+    "guilt": {
+      "n": [
+        "innocence"
+      ]
+    },
+    "guilty": {
+      "a": [
+        "innocent"
+      ]
+    },
+    "halt": {
+      "v": [
+        "execute"
+      ]
+    },
+    "handsome": {
+      "a": [
+        "ugly"
+      ]
+    },
+    "happily": {
+      "r": [
+        "sadly"
+      ]
+    },
+    "happiness": {
+      "n": [
+        "sadness"
+      ]
+    },
+    "happy": {
+      "a": [
+        "sad"
+      ]
+    },
+    "hard": {
+      "a": [
+        "easy",
+        "soft"
+      ]
+    },
+    "hardworking": {
+      "a": [
+        "lazy"
+      ]
+    },
+    "harmful": {
+      "a": [
+        "harmless"
+      ]
+    },
+    "harmless": {
+      "a": [
+        "harmful"
+      ]
+    },
+    "harsh": {
+      "a": [
+        "gentle"
+      ]
+    },
+    "hate": {
+      "n": [
+        "love"
+      ],
+      "v": [
+        "love"
+      ]
+    },
+    "healthy": {
+      "a": [
+        "sick"
+      ]
+    },
+    "heat": {
+      "n": [
+        "cold"
+      ]
+    },
+    "heaven": {
+      "n": [
+        "hell"
+      ]
+    },
+    "heavy": {
+      "a": [
+        "light"
+      ]
+    },
+    "hell": {
+      "n": [
+        "heaven"
+      ]
+    },
+    "hello": {
+      "n": [
+        "goodbye"
+      ]
+    },
+    "help": {
+      "v": [
+        "hinder"
+      ]
+    },
+    "helpful": {
+      "a": [
+        "useless"
+      ]
+    },
+    "hero": {
+      "n": [
+        "villain"
+      ]
+    },
+    "hide": {
+      "v": [
+        "reveal",
+        "show"
+      ]
+    },
+    "high": {
+      "a": [
+        "low"
+      ]
+    },
+    "hinder": {
+      "v": [
+        "help"
+      ]
+    },
+    "hire": {
+      "v": [
+        "fire"
+      ]
+    },
+    "hold": {
+      "v": [
+        "drop",
+        "release"
+      ]
+    },
+    "honest": {
+      "a": [
+        "dishonest"
+      ]
+    },
+    "honestly": {
+      "r": [
+        "dishonestly"
+      ]
+    },
+    "hope": {
+      "n": [
+        "despair"
+      ]
+    },
+    "hopeful": {
+      "a": [
+        "hopeless"
+      ]
+    },
+    "hopeless": {
+      "a": [
+        "hopeful"
+      ]
+    },
+    "horizontal": {
+      "a": [
+        "vertical"
+      ]
+    },
+    "hot": {
+      "a": [
+        "cold"
+      ]
+    },
+    "huge": {
+      "a": [
+        "tiny"
+      ]
+    },
+    "humble": {
+      "a": [
+        "arrogant"
+      ]
+    },
+    "husband": {
+      "n": [
+        "wife"
+      ]
+    },
+    "ignorance": {
+      "n": [
+        "knowledge"
+      ]
+    },
+    "ill": {
+      "a": [
+        "healthy"
+      ]
+    },
+    "illegal": {
+      "a": [
+        "legal"
+      ]
+    },
+    "illegally": {
+      "r": [
+        "legally"
+      ]
+    },
+    "immature": {
+      "a": [
+        "mature"
+      ]
+    },
+    "immoral": {
+      "a": [
+        "moral"
+      ]
+    },
+    "immortal": {
+      "a": [
+        "mortal"
+      ]
+    },
+    "impatient": {
+      "a": [
+        "patient"
+      ]
+    },
+    "impatiently": {
+      "r": [
+        "patiently"
+      ]
+    },
+    "imperfect": {
+      "a": [
+        "perfect"
+      ]
+    },
+    "import": {
+      "v": [
+        "export"
+      ]
+    },
+    "important": {
+      "a": [
+        "unimportant"
+      ]
+    },
+    "impossible": {
+      "a": [
+        "possible"
+      ]
+    },
+    "improve": {
+      "v": [
+        "worsen"
+      ]
+    },
+    "impure": {
+      "a": [
+        "pure"
+      ]
+    },
+    "in": {
+      "x": [
+        "out"
+      ]
+    },
+    "in front of": {
+      "x": [
+        "behind"
+      ]
+    },
+    "inaccurate": {
+      "a": [
+        "accurate"
+      ]
+    },
+    "inappropriate": {
+      "a": [
+        "appropriate"
+      ]
+    },
+    "include": {
+      "v": [
+        "exclude"
+      ]
+    },
+    "incomplete": {
+      "a": [
+        "complete"
+      ]
+    },
+    "incorrectly": {
+      "r": [
+        "correctly"
+      ]
+    },
+    "increase": {
+      "n": [
+        "decrease"
+      ],
+      "v": [
+        "decrease"
+      ]
+    },
+    "independent": {
+      "a": [
+        "dependent"
+      ]
+    },
+    "indifferent": {
+      "a": [
+        "curious"
+      ]
+    },
+    "indoors": {
+      "r": [
+        "outdoors"
+      ]
+    },
+    "inferior": {
+      "a": [
+        "superior"
+      ]
+    },
+    "informal": {
+      "a": [
+        "formal"
+      ]
+    },
+    "inner": {
+      "a": [
+        "outer"
+      ]
+    },
+    "innocence": {
+      "n": [
+        "guilt"
+      ]
+    },
+    "innocent": {
+      "a": [
+        "guilty"
+      ]
+    },
+    "insecure": {
+      "a": [
+        "secure"
+      ]
+    },
+    "insert": {
+      "v": [
+        "extract"
+      ]
+    },
+    "inside": {
+      "x": [
+        "outside"
+      ]
+    },
+    "install": {
+      "v": [
+        "uninstall"
+      ]
+    },
+    "insult": {
+      "v": [
+        "compliment"
+      ]
+    },
+    "intelligent": {
+      "a": [
+        "stupid"
+      ]
+    },
+    "interested": {
+      "a": [
+        "uninterested"
+      ]
+    },
+    "interesting": {
+      "a": [
+        "boring"
+      ]
+    },
+    "interior": {
+      "n": [
+        "exterior"
+      ]
+    },
+    "internal": {
+      "a": [
+        "external"
+      ]
+    },
+    "into": {
+      "x": [
+        "out of"
+      ]
+    },
+    "introvert": {
+      "n": [
+        "extrovert"
+      ]
+    },
+    "invisible": {
+      "a": [
+        "visible"
+      ]
+    },
+    "inward": {
+      "r": [
+        "outward"
+      ]
+    },
+    "irregular": {
+      "a": [
+        "regular"
+      ]
+    },
+    "irrelevant": {
+      "a": [
+        "relevant"
+      ]
+    },
+    "irresponsible": {
+      "a": [
+        "responsible"
+      ]
+    },
+    "irreversible": {
+      "a": [
+        "reversible"
+      ]
+    },
+    "join": {
+      "v": [
+        "leave"
+      ]
+    },
+    "joy": {
+      "n": [
+        "sorrow"
+      ]
+    },
+    "junior": {
+      "a": [
+        "senior"
+      ]
+    },
+    "just": {
+      "a": [
+        "unjust"
+      ]
+    },
+    "kind": {
+      "a": [
+        "cruel"
+      ]
+    },
+    "king": {
+      "n": [
+        "queen"
+      ]
+    },
+    "knowledge": {
+      "n": [
+        "ignorance"
+      ]
+    },
+    "known": {
+      "a": [
+        "unknown"
+      ]
+    },
+    "large": {
+      "a": [
+        "small"
+      ]
+    },
+    "last": {
+      "a": [
+        "first"
+      ]
+    },
+    "late": {
+      "r": [
+        "early"
+      ]
+    },
+    "laugh": {
+      "v": [
+        "cry"
+      ]
+    },
+    "laughter": {
+      "n": [
+        "crying"
+      ]
+    },
+    "lazy": {
+      "a": [
+        "diligent"
+      ]
+    },
+    "lead": {
+      "v": [
+        "follow"
+      ]
+    },
+    "leader": {
+      "n": [
+        "follower"
+      ]
+    },
+    "least": {
+      "x": [
+        "most"
+      ]
+    },
+    "left": {
+      "a": [
+        "right"
+      ]
+    },
+    "legal": {
+      "a": [
+        "illegal"
+      ]
+    },
+    "legally": {
+      "r": [
+        "illegally"
+      ]
+    },
+    "legible": {
+      "a": [
+        "illegible"
+      ]
+    },
+    "lengthen": {
+      "v": [
+        "shorten"
+      ]
+    },
+    "lenient": {
+      "a": [
+        "strict"
+      ]
+    },
+    "less": {
+      "x": [
+        "more"
+      ]
+    },
+    "lie": {
+      "n": [
+        "truth"
+      ]
+    },
+    "life": {
+      "n": [
+        "death"
+      ]
+    },
+    "lift": {
+      "v": [
+        "lower",
+        "drop"
+      ]
+    },
+    "like": {
+      "v": [
+        "dislike"
+      ]
+    },
+    "likely": {
+      "a": [
+        "unlikely"
+      ]
+    },
+    "literate": {
+      "a": [
+        "illiterate"
+      ]
+    },
+    "little": {
+      "x": [
+        "much"
+      ]
+    },
+    "load": {
+      "v": [
+        "unload"
+      ]
+    },
+    "lock": {
+      "v": [
+        "unlock"
+      ]
+    },
+    "logical": {
+      "a": [
+        "illogical"
+      ]
+    },
+    "long": {
+      "a": [
+        "short"
+      ]
+    },
+    "loose": {
+      "a": [
+        "tight"
+      ]
+    },
+    "loquacious": {
+      "a": [
+        "taciturn"
+      ]
+    },
+    "lose": {
+      "v": [
+        "win",
+        "find"
+      ]
+    },
+    "loser": {
+      "n": [
+        "winner"
+      ]
+    },
+    "loss": {
+      "n": [
+        "profit"
+      ]
+    },
+    "loud": {
+      "a": [
+        "quiet"
+      ]
+    },
+    "loudly": {
+      "r": [
+        "quietly"
+      ]
+    },
+    "love": {
+      "n": [
+        "hate"
+      ],
+      "v": [
+        "hate"
+      ]
+    },
+    "low": {
+      "a": [
+        "high"
+      ]
+    },
+    "lower": {
+      "v": [
+        "lift",
+        "raise"
+      ]
+    },
+    "loyal": {
+      "a": [
+        "disloyal"
+      ]
+    },
+    "lucky": {
+      "a": [
+        "unlucky"
+      ]
+    },
+    "major": {
+      "a": [
+        "minor"
+      ]
+    },
+    "majority": {
+      "n": [
+        "minority"
+      ]
+    },
+    "male": {
+      "a": [
+        "female"
+      ]
+    },
+    "man": {
+      "n": [
+        "woman"
+      ]
+    },
+    "many": {
+      "x": [
+        "few"
+      ]
+    },
+    "marry": {
+      "v": [
+        "divorce"
+      ]
+    },
+    "mature": {
+      "a": [
+        "immature"
+      ]
+    },
+    "maximize": {
+      "v": [
+        "minimize"
+      ]
+    },
+    "maximum": {
+      "n": [
+        "minimum"
+      ]
+    },
+    "mean": {
+      "a": [
+        "nice",
+        "kind"
+      ]
+    },
+    "melt": {
+      "v": [
+        "freeze"
+      ]
+    },
+    "merge": {
+      "v": [
+        "split"
+      ]
+    },
+    "messy": {
+      "a": [
+        "tidy"
+      ]
+    },
+    "midnight": {
+      "n": [
+        "noon"
+      ]
+    },
+    "mild": {
+      "a": [
+        "spicy",
+        "harsh"
+      ]
+    },
+    "minimize": {
+      "v": [
+        "maximize"
+      ]
+    },
+    "minimum": {
+      "n": [
+        "maximum"
+      ]
+    },
+    "minor": {
+      "a": [
+        "major"
+      ]
+    },
+    "minority": {
+      "n": [
+        "majority"
+      ]
+    },
+    "misunderstand": {
+      "v": [
+        "understand"
+      ]
+    },
+    "modern": {
+      "a": [
+        "ancient"
+      ]
+    },
+    "moral": {
+      "a": [
+        "immoral"
+      ]
+    },
+    "more": {
+      "x": [
+        "less"
+      ]
+    },
+    "mortal": {
+      "a": [
+        "immortal"
+      ]
+    },
+    "most": {
+      "x": [
+        "least"
+      ]
+    },
+    "mother": {
+      "n": [
+        "father"
+      ]
+    },
+    "much": {
+      "x": [
+        "little"
+      ]
+    },
+    "multiply": {
+      "v": [
+        "divide"
+      ]
+    },
+    "narrow": {
+      "v": [
+        "widen"
+      ]
+    },
+    "natural": {
+      "a": [
+        "artificial"
+      ]
+    },
+    "near": {
+      "r": [
+        "far"
+      ]
+    },
+    "neat": {
+      "a": [
+        "messy"
+      ]
+    },
+    "necessary": {
+      "a": [
+        "unnecessary"
+      ]
+    },
+    "neither": {
+      "x": [
+        "both"
+      ]
+    },
+    "nephew": {
+      "n": [
+        "niece"
+      ]
+    },
+    "never": {
+      "r": [
+        "always"
+      ]
+    },
+    "new": {
+      "a": [
+        "old"
+      ]
+    },
+    "nice": {
+      "a": [
+        "mean"
+      ]
+    },
+    "niece": {
+      "n": [
+        "nephew"
+      ]
+    },
+    "night": {
+      "n": [
+        "day"
+      ]
+    },
+    "no": {
+      "x": [
+        "yes",
+        "some"
+      ]
+    },
+    "no one": {
+      "x": [
+        "someone"
+      ]
+    },
+    "nobody": {
+      "x": [
+        "somebody"
+      ]
+    },
+    "noise": {
+      "n": [
+        "silence"
+      ]
+    },
+    "noisy": {
+      "a": [
+        "quiet"
+      ]
+    },
+    "none": {
+      "x": [
+        "all"
+      ]
+    },
+    "noon": {
+      "n": [
+        "midnight"
+      ]
+    },
+    "north": {
+      "n": [
+        "south"
+      ]
+    },
+    "nothing": {
+      "x": [
+        "something"
+      ]
+    },
+    "novice": {
+      "n": [
+        "expert"
+      ]
+    },
+    "nowhere": {
+      "x": [
+        "somewhere"
+      ]
+    },
+    "obedient": {
+      "a": [
+        "disobedient"
+      ]
+    },
+    "obey": {
+      "v": [
+        "disobey"
+      ]
+    },
+    "occasionally": {
+      "r": [
+        "often"
+      ]
+    },
+    "odd": {
+      "a": [
+        "even"
+      ]
+    },
+    "off": {
+      "x": [
+        "on"
+      ]
+    },
+    "official": {
+      "a": [
+        "unofficial"
+      ]
+    },
+    "often": {
+      "r": [
+        "rarely"
+      ]
+    },
+    "old": {
+      "a": [
+        "new",
+        "young"
+      ]
+    },
+    "on": {
+      "x": [
+        "off"
+      ]
+    },
+    "opaque": {
+      "a": [
+        "transparent"
+      ]
+    },
+    "open": {
+      "a": [
+        "closed"
+      ],
+      "v": [
+        "close",
+        "shut"
+      ]
+    },
+    "oppose": {
+      "v": [
+        "support"
+      ]
+    },
+    "optimism": {
+      "n": [
+        "pessimism"
+      ]
+    },
+    "optimist": {
+      "n": [
+        "pessimist"
+      ]
+    },
+    "optimistic": {
+      "a": [
+        "pessimistic"
+      ]
+    },
+    "or": {
+      "x": [
+        "and"
+      ]
+    },
+    "order": {
+      "n": [
+        "disorder"
+      ]
+    },
+    "ordinary": {
+      "a": [
+        "special"
+      ]
+    },
+    "organized": {
+      "a": [
+        "disorganized"
+      ]
+    },
+    "out": {
+      "x": [
+        "in"
+      ]
+    },
+    "out of": {
+      "x": [
+        "into"
+      ]
+    },
+    "outdoors": {
+      "r": [
+        "indoors"
+      ]
+    },
+    "outer": {
+      "a": [
+        "inner"
+      ]
+    },
+    "outgoing": {
+      "a": [
+        "shy"
+      ]
+    },
+    "outside": {
+      "x": [
+        "inside"
+      ]
+    },
+    "over": {
+      "x": [
+        "under"
+      ]
+    },
+    "overwrite": {
+      "v": [
+        "preserve"
+      ]
+    },
+    "pack": {
+      "v": [
+        "unpack"
+      ]
+    },
+    "pain": {
+      "n": [
+        "pleasure"
+      ]
+    },
+    "painful": {
+      "a": [
+        "painless"
+      ]
+    },
+    "painless": {
+      "a": [
+        "painful"
+      ]
+    },
+    "parsimonious": {
+      "a": [
+        "generous"
+      ]
+    },
+    "pass": {
+      "v": [
+        "fail"
+      ]
+    },
+    "patient": {
+      "a": [
+        "impatient"
+      ]
+    },
+    "patiently": {
+      "r": [
+        "impatiently"
+      ]
+    },
+    "pause": {
+      "v": [
+        "resume"
+      ]
+    },
+    "peace": {
+      "n": [
+        "war"
+      ]
+    },
+    "peaceful": {
+      "a": [
+        "violent"
+      ]
+    },
+    "perfect": {
+      "a": [
+        "imperfect"
+      ]
+    },
+    "permanent": {
+      "a": [
+        "temporary",
+        "ephemeral"
+      ]
+    },
+    "permit": {
+      "v": [
+        "forbid"
+      ]
+    },
+    "pessimist": {
+      "n": [
+        "optimist"
+      ]
+    },
+    "pessimistic": {
+      "a": [
+        "optimistic"
+      ]
+    },
+    "plain": {
+      "a": [
+        "fancy"
+      ]
+    },
+    "playful": {
+      "a": [
+        "serious"
+      ]
+    },
+    "pleasant": {
+      "a": [
+        "unpleasant"
+      ]
+    },
+    "pleasure": {
+      "n": [
+        "pain"
+      ]
+    },
+    "polite": {
+      "a": [
+        "rude"
+      ]
+    },
+    "politely": {
+      "r": [
+        "rudely"
+      ]
+    },
+    "poor": {
+      "a": [
+        "rich"
+      ]
+    },
+    "popular": {
+      "a": [
+        "unpopular"
+      ]
+    },
+    "possible": {
+      "a": [
+        "impossible"
+      ]
+    },
+    "poverty": {
+      "n": [
+        "wealth"
+      ]
+    },
+    "praise": {
+      "n": [
+        "criticism"
+      ]
+    },
+    "prepared": {
+      "a": [
+        "unprepared"
+      ]
+    },
+    "presence": {
+      "n": [
+        "absence"
+      ]
+    },
+    "present": {
+      "a": [
+        "absent"
+      ]
+    },
+    "preserve": {
+      "v": [
+        "overwrite"
+      ]
+    },
+    "pretty": {
+      "a": [
+        "ugly"
+      ]
+    },
+    "primary": {
+      "a": [
+        "secondary"
+      ]
+    },
+    "prince": {
+      "n": [
+        "princess"
+      ]
+    },
+    "princess": {
+      "n": [
+        "prince"
+      ]
+    },
+    "private": {
+      "a": [
+        "public"
+      ]
+    },
+    "privately": {
+      "r": [
+        "publicly"
+      ]
+    },
+    "probable": {
+      "a": [
+        "improbable"
+      ]
+    },
+    "problem": {
+      "n": [
+        "solution"
+      ]
+    },
+    "produce": {
+      "v": [
+        "consume"
+      ]
+    },
+    "professional": {
+      "a": [
+        "amateur"
+      ]
+    },
+    "profit": {
+      "n": [
+        "loss"
+      ]
+    },
+    "prohibit": {
+      "v": [
+        "allow"
+      ]
+    },
+    "proper": {
+      "a": [
+        "improper"
+      ]
+    },
+    "proud": {
+      "a": [
+        "ashamed"
+      ]
+    },
+    "public": {
+      "a": [
+        "private"
+      ]
+    },
+    "publicly": {
+      "r": [
+        "privately"
+      ]
+    },
+    "pull": {
+      "v": [
+        "push"
+      ]
+    },
+    "punish": {
+      "v": [
+        "reward"
+      ]
+    },
+    "pure": {
+      "a": [
+        "impure"
+      ]
+    },
+    "push": {
+      "v": [
+        "pull"
+      ]
+    },
+    "qualified": {
+      "a": [
+        "unqualified"
+      ]
+    },
+    "queen": {
+      "n": [
+        "king"
+      ]
+    },
+    "question": {
+      "n": [
+        "answer"
+      ]
+    },
+    "quick": {
+      "a": [
+        "slow"
+      ]
+    },
+    "quickly": {
+      "r": [
+        "slowly"
+      ]
+    },
+    "quiet": {
+      "a": [
+        "loud"
+      ]
+    },
+    "quietly": {
+      "r": [
+        "loudly"
+      ]
+    },
+    "raise": {
+      "v": [
+        "lower"
+      ]
+    },
+    "rapidly": {
+      "r": [
+        "slowly"
+      ]
+    },
+    "rarely": {
+      "r": [
+        "often"
+      ]
+    },
+    "rational": {
+      "a": [
+        "irrational"
+      ]
+    },
+    "raw": {
+      "a": [
+        "cooked"
+      ]
+    },
+    "real": {
+      "a": [
+        "fake"
+      ]
+    },
+    "reality": {
+      "n": [
+        "fantasy"
+      ]
+    },
+    "receive": {
+      "v": [
+        "send"
+      ]
+    },
+    "reduce": {
+      "v": [
+        "increase"
+      ]
+    },
+    "refuse": {
+      "v": [
+        "accept"
+      ]
+    },
+    "regular": {
+      "a": [
+        "irregular"
+      ]
+    },
+    "reject": {
+      "v": [
+        "accept"
+      ]
+    },
+    "relevant": {
+      "a": [
+        "irrelevant"
+      ]
+    },
+    "reliable": {
+      "a": [
+        "unreliable"
+      ]
+    },
+    "remember": {
+      "v": [
+        "forget"
+      ]
+    },
+    "remove": {
+      "v": [
+        "add"
+      ]
+    },
+    "repair": {
+      "v": [
+        "damage"
+      ]
+    },
+    "repulsive": {
+      "a": [
+        "attractive"
+      ]
+    },
+    "responsible": {
+      "a": [
+        "irresponsible"
+      ]
+    },
+    "resume": {
+      "v": [
+        "pause"
+      ]
+    },
+    "retreat": {
+      "v": [
+        "advance"
+      ]
+    },
+    "reveal": {
+      "v": [
+        "hide",
+        "conceal"
+      ]
+    },
+    "reversible": {
+      "a": [
+        "irreversible"
+      ]
+    },
+    "reward": {
+      "v": [
+        "punish"
+      ]
+    },
+    "rich": {
+      "a": [
+        "poor"
+      ]
+    },
+    "rigid": {
+      "a": [
+        "flexible"
+      ]
+    },
+    "rise": {
+      "v": [
+        "fall"
+      ]
+    },
+    "rough": {
+      "a": [
+        "smooth"
+      ]
+    },
+    "roughly": {
+      "r": [
+        "gently"
+      ]
+    },
+    "rude": {
+      "a": [
+        "polite"
+      ]
+    },
+    "rudely": {
+      "r": [
+        "politely"
+      ]
+    },
+    "rural": {
+      "a": [
+        "urban"
+      ]
+    },
+    "sad": {
+      "a": [
+        "happy"
+      ]
+    },
+    "sadly": {
+      "r": [
+        "happily"
+      ]
+    },
+    "sadness": {
+      "n": [
+        "happiness"
+      ]
+    },
+    "safe": {
+      "a": [
+        "dangerous"
+      ]
+    },
+    "safely": {
+      "r": [
+        "dangerously"
+      ]
+    },
+    "same": {
+      "a": [
+        "different"
+      ]
+    },
+    "satisfied": {
+      "a": [
+        "dissatisfied"
+      ]
+    },
+    "save": {
+      "v": [
+        "spend"
+      ]
+    },
+    "scatter": {
+      "v": [
+        "gather"
+      ]
+    },
+    "secondary": {
+      "a": [
+        "primary"
+      ]
+    },
+    "secure": {
+      "a": [
+        "insecure"
+      ]
+    },
+    "seldom": {
+      "r": [
+        "often"
+      ]
+    },
+    "selfish": {
+      "a": [
+        "generous"
+      ]
+    },
+    "sell": {
+      "v": [
+        "buy"
+      ]
+    },
+    "send": {
+      "v": [
+        "receive"
+      ]
+    },
+    "senior": {
+      "a": [
+        "junior"
+      ]
+    },
+    "separate": {
+      "v": [
+        "combine"
+      ]
+    },
+    "serious": {
+      "a": [
+        "playful"
+      ]
+    },
+    "shallow": {
+      "a": [
+        "deep"
+      ]
+    },
+    "sharp": {
+      "a": [
+        "blunt"
+      ]
+    },
+    "short": {
+      "a": [
+        "tall",
+        "long"
+      ]
+    },
+    "shorten": {
+      "v": [
+        "lengthen"
+      ]
+    },
+    "shout": {
+      "v": [
+        "whisper"
+      ]
+    },
+    "show": {
+      "v": [
+        "hide"
+      ]
+    },
+    "shrink": {
+      "v": [
+        "grow"
+      ]
+    },
+    "shut": {
+      "v": [
+        "open"
+      ]
+    },
+    "shy": {
+      "a": [
+        "outgoing"
+      ]
+    },
+    "sick": {
+      "a": [
+        "healthy"
+      ]
+    },
+    "silence": {
+      "n": [
+        "noise"
+      ]
+    },
+    "silent": {
+      "a": [
+        "noisy"
+      ]
+    },
+    "similar": {
+      "a": [
+        "different"
+      ]
+    },
+    "simple": {
+      "a": [
+        "complicated"
+      ]
+    },
+    "simplify": {
+      "v": [
+        "complicate"
+      ]
+    },
+    "sink": {
+      "v": [
+        "float"
+      ]
+    },
+    "sister": {
+      "n": [
+        "brother"
+      ]
+    },
+    "sit": {
+      "v": [
+        "stand"
+      ]
+    },
+    "skilled": {
+      "a": [
+        "unskilled"
+      ]
+    },
+    "sleep": {
+      "v": [
+        "wake"
+      ]
+    },
+    "slow": {
+      "a": [
+        "fast"
+      ]
+    },
+    "slowly": {
+      "r": [
+        "quickly"
+      ]
+    },
+    "small": {
+      "a": [
+        "big"
+      ]
+    },
+    "smart": {
+      "a": [
+        "stupid"
+      ]
+    },
+    "smile": {
+      "v": [
+        "frown"
+      ]
+    },
+    "smooth": {
+      "a": [
+        "rough"
+      ]
+    },
+    "sober": {
+      "a": [
+        "drunk"
+      ]
+    },
+    "soft": {
+      "a": [
+        "hard"
+      ]
+    },
+    "softly": {
+      "r": [
+        "loudly"
+      ]
+    },
+    "solution": {
+      "n": [
+        "problem"
+      ]
+    },
+    "some": {
+      "x": [
+        "no"
+      ]
+    },
+    "somebody": {
+      "x": [
+        "nobody"
+      ]
+    },
+    "someone": {
+      "x": [
+        "no one"
+      ]
+    },
+    "something": {
+      "x": [
+        "nothing"
+      ]
+    },
+    "sometimes": {
+      "r": [
+        "never"
+      ]
+    },
+    "somewhere": {
+      "x": [
+        "nowhere"
+      ]
+    },
+    "son": {
+      "n": [
+        "daughter"
+      ]
+    },
+    "sorrow": {
+      "n": [
+        "joy"
+      ]
+    },
+    "south": {
+      "n": [
+        "north"
+      ]
+    },
+    "special": {
+      "a": [
+        "ordinary"
+      ]
+    },
+    "spend": {
+      "v": [
+        "save"
+      ]
+    },
+    "spicy": {
+      "a": [
+        "mild"
+      ]
+    },
+    "split": {
+      "v": [
+        "merge"
+      ]
+    },
+    "stale": {
+      "a": [
+        "fresh"
+      ]
+    },
+    "stand": {
+      "v": [
+        "sit"
+      ]
+    },
+    "start": {
+      "v": [
+        "stop",
+        "finish"
+      ]
+    },
+    "stationary": {
+      "a": [
+        "moving"
+      ]
+    },
+    "stop": {
+      "v": [
+        "start",
+        "continue"
+      ]
+    },
+    "straight": {
+      "a": [
+        "curly"
+      ]
+    },
+    "straighten": {
+      "v": [
+        "bend"
+      ]
+    },
+    "strength": {
+      "n": [
+        "weakness"
+      ]
+    },
+    "strengthen": {
+      "v": [
+        "weaken"
+      ]
+    },
+    "strict": {
+      "a": [
+        "lenient"
+      ]
+    },
+    "strong": {
+      "a": [
+        "weak"
+      ]
+    },
+    "stupid": {
+      "a": [
+        "smart"
+      ]
+    },
+    "subscribe": {
+      "v": [
+        "unsubscribe"
+      ]
+    },
+    "succeed": {
+      "v": [
+        "fail"
+      ]
+    },
+    "success": {
+      "n": [
+        "failure"
+      ]
+    },
+    "successful": {
+      "a": [
+        "unsuccessful"
+      ]
+    },
+    "suddenly": {
+      "r": [
+        "gradually"
+      ]
+    },
+    "suitable": {
+      "a": [
+        "unsuitable"
+      ]
+    },
+    "summer": {
+      "n": [
+        "winter"
+      ]
+    },
+    "sunny": {
+      "a": [
+        "cloudy"
+      ]
+    },
+    "sunrise": {
+      "n": [
+        "sunset"
+      ]
+    },
+    "sunset": {
+      "n": [
+        "sunrise"
+      ]
+    },
+    "superior": {
+      "a": [
+        "inferior"
+      ]
+    },
+    "support": {
+      "v": [
+        "oppose"
+      ]
+    },
+    "sure": {
+      "a": [
+        "unsure"
+      ]
+    },
+    "sweet": {
+      "a": [
+        "bitter"
+      ]
+    },
+    "synthetic": {
+      "a": [
+        "natural"
+      ]
+    },
+    "taciturn": {
+      "a": [
+        "loquacious"
+      ]
+    },
+    "take": {
+      "v": [
+        "give"
+      ]
+    },
+    "tall": {
+      "a": [
+        "short"
+      ]
+    },
+    "temporary": {
+      "a": [
+        "permanent"
+      ]
+    },
+    "terrible": {
+      "a": [
+        "great",
+        "wonderful"
+      ]
+    },
+    "thick": {
+      "a": [
+        "thin"
+      ]
+    },
+    "thin": {
+      "a": [
+        "fat",
+        "thick"
+      ]
+    },
+    "tidy": {
+      "a": [
+        "messy"
+      ]
+    },
+    "tie": {
+      "v": [
+        "untie"
+      ]
+    },
+    "tight": {
+      "a": [
+        "loose"
+      ]
+    },
+    "timid": {
+      "a": [
+        "bold"
+      ]
+    },
+    "tiny": {
+      "a": [
+        "huge"
+      ]
+    },
+    "together": {
+      "x": [
+        "apart"
+      ]
+    },
+    "tolerant": {
+      "a": [
+        "intolerant"
+      ]
+    },
+    "top": {
+      "n": [
+        "bottom"
+      ]
+    },
+    "tragedy": {
+      "n": [
+        "comedy"
+      ]
+    },
+    "transparent": {
+      "a": [
+        "opaque"
+      ]
+    },
+    "true": {
+      "a": [
+        "false"
+      ]
+    },
+    "truth": {
+      "n": [
+        "lie"
+      ]
+    },
+    "ugly": {
+      "a": [
+        "beautiful"
+      ]
+    },
+    "unable": {
+      "a": [
+        "able"
+      ]
+    },
+    "unavailable": {
+      "a": [
+        "available"
+      ]
+    },
+    "unaware": {
+      "a": [
+        "aware"
+      ]
+    },
+    "uncertain": {
+      "a": [
+        "certain"
+      ]
+    },
+    "uncle": {
+      "n": [
+        "aunt"
+      ]
+    },
+    "unclear": {
+      "a": [
+        "clear"
+      ]
+    },
+    "uncomfortable": {
+      "a": [
+        "comfortable"
+      ]
+    },
+    "uncover": {
+      "v": [
+        "cover"
+      ]
+    },
+    "undeploy": {
+      "v": [
+        "deploy"
+      ]
+    },
+    "under": {
+      "x": [
+        "over"
+      ]
+    },
+    "understand": {
+      "v": [
+        "misunderstand"
+      ]
+    },
+    "undress": {
+      "v": [
+        "dress"
+      ]
+    },
+    "unequal": {
+      "a": [
+        "equal"
+      ]
+    },
+    "unfair": {
+      "a": [
+        "fair"
+      ]
+    },
+    "unfairly": {
+      "r": [
+        "fairly"
+      ]
+    },
+    "unfaithful": {
+      "a": [
+        "faithful"
+      ]
+    },
+    "unfamiliar": {
+      "a": [
+        "familiar"
+      ]
+    },
+    "unfold": {
+      "v": [
+        "fold"
+      ]
+    },
+    "unfortunate": {
+      "a": [
+        "fortunate"
+      ]
+    },
+    "unfriendly": {
+      "a": [
+        "friendly"
+      ]
+    },
+    "unimportant": {
+      "a": [
+        "important"
+      ]
+    },
+    "uninstall": {
+      "v": [
+        "install"
+      ]
+    },
+    "uninterested": {
+      "a": [
+        "interested"
+      ]
+    },
+    "unite": {
+      "v": [
+        "divide"
+      ]
+    },
+    "unjust": {
+      "a": [
+        "just"
+      ]
+    },
+    "unknown": {
+      "a": [
+        "famous"
+      ]
+    },
+    "unlikely": {
+      "a": [
+        "likely"
+      ]
+    },
+    "unload": {
+      "v": [
+        "load"
+      ]
+    },
+    "unlock": {
+      "v": [
+        "lock"
+      ]
+    },
+    "unlucky": {
+      "a": [
+        "lucky"
+      ]
+    },
+    "unnecessary": {
+      "a": [
+        "necessary"
+      ]
+    },
+    "unpack": {
+      "v": [
+        "pack"
+      ]
+    },
+    "unpleasant": {
+      "a": [
+        "pleasant"
+      ]
+    },
+    "unskilled": {
+      "a": [
+        "skilled"
+      ]
+    },
+    "unsubscribe": {
+      "v": [
+        "subscribe"
+      ]
+    },
+    "unsuccessful": {
+      "a": [
+        "successful"
+      ]
+    },
+    "unsure": {
+      "a": [
+        "sure"
+      ]
+    },
+    "untie": {
+      "v": [
+        "tie"
+      ]
+    },
+    "unusual": {
+      "a": [
+        "usual"
+      ]
+    },
+    "unwrap": {
+      "v": [
+        "wrap"
+      ]
+    },
+    "up": {
+      "x": [
+        "down"
+      ]
+    },
+    "upload": {
+      "v": [
+        "download"
+      ]
+    },
+    "upper": {
+      "a": [
+        "lower"
+      ]
+    },
+    "upstairs": {
+      "n": [
+        "downstairs"
+      ]
+    },
+    "upward": {
+      "r": [
+        "downward"
+      ]
+    },
+    "useful": {
+      "a": [
+        "useless"
+      ]
+    },
+    "useless": {
+      "a": [
+        "useful"
+      ]
+    },
+    "usual": {
+      "a": [
+        "unusual"
+      ]
+    },
+    "usually": {
+      "r": [
+        "rarely"
+      ]
+    },
+    "vague": {
+      "a": [
+        "clear"
+      ]
+    },
+    "vertical": {
+      "a": [
+        "horizontal"
+      ]
+    },
+    "vice": {
+      "n": [
+        "virtue"
+      ]
+    },
+    "victory": {
+      "n": [
+        "defeat"
+      ]
+    },
+    "villain": {
+      "n": [
+        "hero"
+      ]
+    },
+    "violent": {
+      "a": [
+        "peaceful"
+      ]
+    },
+    "virtue": {
+      "n": [
+        "vice"
+      ]
+    },
+    "virtuous": {
+      "a": [
+        "wicked"
+      ]
+    },
+    "visible": {
+      "a": [
+        "invisible"
+      ]
+    },
+    "voluntary": {
+      "a": [
+        "involuntary"
+      ]
+    },
+    "wake": {
+      "v": [
+        "sleep"
+      ]
+    },
+    "war": {
+      "n": [
+        "peace"
+      ]
+    },
+    "warm": {
+      "v": [
+        "cool"
+      ]
+    },
+    "weak": {
+      "a": [
+        "strong"
+      ]
+    },
+    "weaken": {
+      "v": [
+        "strengthen"
+      ]
+    },
+    "weakness": {
+      "n": [
+        "strength"
+      ]
+    },
+    "wealth": {
+      "n": [
+        "poverty"
+      ]
+    },
+    "wealthy": {
+      "a": [
+        "poor"
+      ]
+    },
+    "well": {
+      "r": [
+        "badly"
+      ]
+    },
+    "west": {
+      "n": [
+        "east"
+      ]
+    },
+    "wet": {
+      "a": [
+        "dry"
+      ]
+    },
+    "whisper": {
+      "v": [
+        "shout"
+      ]
+    },
+    "white": {
+      "a": [
+        "black"
+      ]
+    },
+    "wicked": {
+      "a": [
+        "virtuous"
+      ]
+    },
+    "wide": {
+      "a": [
+        "narrow"
+      ]
+    },
+    "widen": {
+      "v": [
+        "narrow"
+      ]
+    },
+    "wife": {
+      "n": [
+        "husband"
+      ]
+    },
+    "willing": {
+      "a": [
+        "unwilling"
+      ]
+    },
+    "win": {
+      "v": [
+        "lose"
+      ]
+    },
+    "winner": {
+      "n": [
+        "loser"
+      ]
+    },
+    "winter": {
+      "n": [
+        "summer"
+      ]
+    },
+    "wise": {
+      "a": [
+        "foolish"
+      ]
+    },
+    "with": {
+      "x": [
+        "without"
+      ]
+    },
+    "without": {
+      "x": [
+        "with"
+      ]
+    },
+    "woman": {
+      "n": [
+        "man"
+      ]
+    },
+    "wonderful": {
+      "a": [
+        "awful"
+      ]
+    },
+    "worsen": {
+      "v": [
+        "improve"
+      ]
+    },
+    "wrap": {
+      "v": [
+        "unwrap"
+      ]
+    },
+    "wrong": {
+      "a": [
+        "right"
+      ]
+    },
+    "yes": {
+      "x": [
+        "no"
+      ]
+    },
+    "yet": {
+      "x": [
+        "already"
+      ]
+    },
+    "young": {
+      "a": [
+        "old"
+      ]
+    },
+    "heal": {
+      "v": [
+        "harm"
+      ]
+    },
+    "harm": {
+      "v": [
+        "heal"
+      ]
+    },
+    "abstruse": {
+      "a": [
+        "clear",
+        "obvious",
+        "simple"
+      ]
+    },
+    "acerbic": {
+      "a": [
+        "sweet",
+        "mild",
+        "kind"
+      ]
+    },
+    "acrimonious": {
+      "a": [
+        "amicable",
+        "harmonious"
+      ]
+    },
+    "alacrity": {
+      "n": [
+        "reluctance",
+        "apathy"
+      ]
+    },
+    "ameliorate": {
+      "v": [
+        "worsen",
+        "deteriorate"
+      ]
+    },
+    "anachronistic": {
+      "a": [
+        "modern",
+        "contemporary"
+      ]
+    },
+    "anomalous": {
+      "a": [
+        "normal",
+        "typical"
+      ]
+    },
+    "apocryphal": {
+      "n": [
+        "authentic",
+        "genuine"
+      ]
+    },
+    "arduous": {
+      "a": [
+        "easy",
+        "effortless"
+      ]
+    },
+    "ascetic": {
+      "a": [
+        "hedonistic",
+        "self-indulgent"
+      ]
+    },
+    "assiduous": {
+      "a": [
+        "lazy",
+        "indolent",
+        "negligent"
+      ]
+    },
+    "avaricious": {
+      "a": [
+        "generous",
+        "unselfish"
+      ]
+    },
+    "banal": {
+      "a": [
+        "original",
+        "novel"
+      ]
+    },
+    "belligerent": {
+      "a": [
+        "peaceful",
+        "pacific"
+      ]
+    },
+    "boisterous": {
+      "a": [
+        "quiet",
+        "restrained"
+      ]
+    },
+    "brevity": {
+      "n": [
+        "verbosity",
+        "lengthiness"
+      ]
+    },
+    "clandestine": {
+      "n": [
+        "overt",
+        "open"
+      ]
+    },
+    "clemency": {
+      "n": [
+        "severity",
+        "harshness",
+        "mercilessness"
+      ]
+    },
+    "cogent": {
+      "a": [
+        "unconvincing",
+        "unpersuasive"
+      ]
+    },
+    "complacent": {
+      "a": [
+        "concerned",
+        "dissatisfied"
+      ]
+    },
+    "culpable": {
+      "a": [
+        "innocent",
+        "blameless"
+      ]
+    },
+    "dearth": {
+      "n": [
+        "abundance",
+        "plenty"
+      ]
+    },
+    "debilitate": {
+      "v": [
+        "strengthen",
+        "invigorate"
+      ]
+    },
+    "deference": {
+      "n": [
+        "defiance",
+        "disrespect"
+      ]
+    },
+    "deleterious": {
+      "a": [
+        "beneficial",
+        "salutary"
+      ]
+    },
+    "despondent": {
+      "a": [
+        "hopeful",
+        "elated",
+        "cheerful"
+      ]
+    },
+    "dilatory": {
+      "a": [
+        "prompt",
+        "expeditious"
+      ]
+    },
+    "disparate": {
+      "a": [
+        "similar",
+        "homogeneous"
+      ]
+    },
+    "ebullient": {
+      "a": [
+        "depressed",
+        "subdued"
+      ]
+    },
+    "equanimity": {
+      "n": [
+        "agitation",
+        "anxiety"
+      ]
+    },
+    "erudite": {
+      "v": [
+        "ignorant",
+        "unlearned"
+      ]
+    },
+    "evanescent": {
+      "n": [
+        "permanent",
+        "enduring"
+      ]
+    },
+    "exacerbate": {
+      "v": [
+        "alleviate",
+        "ameliorate"
+      ]
+    },
+    "exculpate": {
+      "v": [
+        "inculpate",
+        "incriminate"
+      ]
+    },
+    "exonerate": {
+      "v": [
+        "incriminate",
+        "convict"
+      ]
+    },
+    "expedite": {
+      "v": [
+        "delay",
+        "hinder"
+      ]
+    },
+    "fecund": {
+      "n": [
+        "barren",
+        "infertile"
+      ]
+    },
+    "furtive": {
+      "a": [
+        "open",
+        "overt"
+      ]
+    },
+    "garrulous": {
+      "a": [
+        "taciturn",
+        "reticent"
+      ]
+    },
+    "guileless": {
+      "a": [
+        "deceitful",
+        "cunning",
+        "artful"
+      ]
+    },
+    "hackneyed": {
+      "v": [
+        "original",
+        "novel"
+      ]
+    },
+    "hegemony": {
+      "n": [
+        "subordination",
+        "subservience"
+      ]
+    },
+    "hubris": {
+      "n": [
+        "humility",
+        "modesty"
+      ]
+    },
+    "impecunious": {
+      "a": [
+        "wealthy",
+        "affluent"
+      ]
+    },
+    "imperious": {
+      "a": [
+        "humble",
+        "submissive"
+      ]
+    },
+    "inadvertent": {
+      "a": [
+        "intentional",
+        "deliberate",
+        "advertent"
+      ]
+    },
+    "incipient": {
+      "a": [
+        "mature",
+        "developed"
+      ]
+    },
+    "indolent": {
+      "a": [
+        "industrious",
+        "diligent"
+      ]
+    },
+    "inert": {
+      "a": [
+        "active",
+        "reactive"
+      ]
+    },
+    "inimical": {
+      "a": [
+        "friendly",
+        "favorable",
+        "favourable"
+      ]
+    },
+    "insipid": {
+      "a": [
+        "flavorful",
+        "flavoursome",
+        "interesting"
+      ]
+    },
+    "intransigent": {
+      "a": [
+        "flexible",
+        "compliant"
+      ]
+    },
+    "inveterate": {
+      "v": [
+        "occasional",
+        "unconfirmed"
+      ]
+    },
+    "irascible": {
+      "a": [
+        "good-natured",
+        "placid",
+        "easygoing"
+      ]
+    },
+    "laconic": {
+      "a": [
+        "verbose",
+        "wordy"
+      ]
+    },
+    "languid": {
+      "a": [
+        "energetic",
+        "vigorous"
+      ]
+    },
+    "lassitude": {
+      "n": [
+        "vigor",
+        "vigour",
+        "energy"
+      ]
+    },
+    "laud": {
+      "v": [
+        "condemn",
+        "criticize",
+        "criticise"
+      ]
+    },
+    "lucid": {
+      "a": [
+        "obscure",
+        "confused",
+        "unclear"
+      ]
+    },
+    "magnanimous": {
+      "a": [
+        "petty",
+        "mean",
+        "vindictive"
+      ]
+    },
+    "malleable": {
+      "a": [
+        "rigid",
+        "unyielding"
+      ]
+    },
+    "mendacious": {
+      "a": [
+        "truthful",
+        "honest"
+      ]
+    },
+    "mercurial": {
+      "a": [
+        "stable",
+        "constant"
+      ]
+    },
+    "meticulous": {
+      "a": [
+        "careless",
+        "sloppy"
+      ]
+    },
+    "munificent": {
+      "a": [
+        "stingy",
+        "parsimonious"
+      ]
+    },
+    "nebulous": {
+      "a": [
+        "clear",
+        "definite"
+      ]
+    },
+    "obdurate": {
+      "v": [
+        "yielding",
+        "compliant"
+      ]
+    },
+    "obsequious": {
+      "a": [
+        "assertive",
+        "defiant"
+      ]
+    },
+    "paucity": {
+      "n": [
+        "abundance",
+        "plenty"
+      ]
+    },
+    "pellucid": {
+      "a": [
+        "opaque",
+        "unclear"
+      ]
+    },
+    "penurious": {
+      "a": [
+        "generous",
+        "affluent"
+      ]
+    },
+    "perfunctory": {
+      "n": [
+        "thorough",
+        "careful"
+      ]
+    },
+    "pernicious": {
+      "a": [
+        "beneficial",
+        "salutary"
+      ]
+    },
+    "perspicacious": {
+      "a": [
+        "obtuse",
+        "unperceptive"
+      ]
+    },
+    "phlegmatic": {
+      "a": [
+        "excitable",
+        "emotional"
+      ]
+    },
+    "placate": {
+      "v": [
+        "provoke",
+        "antagonize",
+        "antagonise"
+      ]
+    },
+    "poignant": {
+      "a": [
+        "unmoving",
+        "unemotional"
+      ]
+    },
+    "profligate": {
+      "v": [
+        "frugal",
+        "thrifty"
+      ]
+    },
+    "pugnacious": {
+      "a": [
+        "peaceful",
+        "pacific"
+      ]
+    },
+    "querulous": {
+      "a": [
+        "contented",
+        "uncomplaining"
+      ]
+    },
+    "quiescent": {
+      "n": [
+        "active",
+        "restless"
+      ]
+    },
+    "recalcitrant": {
+      "a": [
+        "compliant",
+        "obedient"
+      ]
+    },
+    "recondite": {
+      "a": [
+        "simple",
+        "obvious",
+        "accessible"
+      ]
+    },
+    "reticent": {
+      "a": [
+        "talkative",
+        "communicative"
+      ]
+    },
+    "sagacious": {
+      "a": [
+        "foolish",
+        "unwise"
+      ]
+    },
+    "salubrious": {
+      "a": [
+        "insalubrious",
+        "unhealthy"
+      ]
+    },
+    "sanguine": {
+      "n": [
+        "pessimistic",
+        "despondent"
+      ]
+    },
+    "serendipitous": {
+      "a": [
+        "unfortunate",
+        "unlucky"
+      ]
+    },
+    "solicitous": {
+      "a": [
+        "unconcerned",
+        "inattentive"
+      ]
+    },
+    "soporific": {
+      "a": [
+        "stimulating",
+        "invigorating"
+      ]
+    },
+    "spurious": {
+      "a": [
+        "genuine",
+        "authentic"
+      ]
+    },
+    "stolid": {
+      "a": [
+        "emotional",
+        "expressive"
+      ]
+    },
+    "surreptitious": {
+      "a": [
+        "open",
+        "overt"
+      ]
+    },
+    "tacit": {
+      "n": [
+        "explicit",
+        "express"
+      ]
+    },
+    "temerity": {
+      "n": [
+        "caution",
+        "timidity"
+      ]
+    },
+    "tenacious": {
+      "a": [
+        "yielding",
+        "irresolute"
+      ]
+    },
+    "torpid": {
+      "a": [
+        "active",
+        "energetic"
+      ]
+    },
+    "truculent": {
+      "a": [
+        "gentle",
+        "peaceful"
+      ]
+    },
+    "ubiquitous": {
+      "a": [
+        "rare",
+        "scarce"
+      ]
+    },
+    "vacillate": {
+      "v": [
+        "decide",
+        "resolve"
+      ]
+    },
+    "venerate": {
+      "v": [
+        "despise",
+        "disrespect"
+      ]
+    },
+    "vindicate": {
+      "v": [
+        "incriminate",
+        "condemn"
+      ]
+    },
+    "vitriolic": {
+      "a": [
+        "mild",
+        "kind"
+      ]
+    },
+    "vociferous": {
+      "a": [
+        "quiet",
+        "silent"
+      ]
+    },
+    "zealous": {
+      "a": [
+        "apathetic",
+        "indifferent"
+      ]
+    },
+    "conduction": {
+      "n": [
+        "insulation"
+      ]
+    },
+    "symmetric": {
+      "a": [
+        "asymmetric",
+        "nonsymmetric"
+      ]
+    },
+    "discrete": {
+      "a": [
+        "continuous"
+      ]
+    },
+    "numerator": {
+      "n": [
+        "denominator"
+      ]
+    },
+    "dividend": {
+      "n": [
+        "divisor"
+      ]
+    },
+    "induction": {
+      "n": [
+        "deduction"
+      ]
+    },
+    "compile": {
+      "v": [
+        "decompile"
+      ]
+    },
+    "serialize": {
+      "v": [
+        "deserialize"
+      ]
+    },
+    "deterministic": {
+      "a": [
+        "nondeterministic",
+        "stochastic"
+      ]
+    },
+    "bilateral": {
+      "a": [
+        "unilateral"
+      ]
+    },
+    "liquidity": {
+      "n": [
+        "illiquidity"
+      ]
+    },
+    "surplus": {
+      "n": [
+        "deficit"
+      ]
+    },
+    "inflammable": {
+      "a": [
+        "nonflammable",
+        "noninflammable"
+      ]
+    },
+    "invaluable": {
+      "a": [
+        "worthless",
+        "valueless"
+      ]
+    },
+    "infamous": {
+      "a": [
+        "honorable",
+        "honourable",
+        "reputable"
+      ]
+    },
+    "disinterested": {
+      "a": [
+        "biased",
+        "interested",
+        "partial"
+      ]
+    },
+    "unassuming": {
+      "a": [
+        "arrogant",
+        "pretentious",
+        "assuming"
+      ]
+    },
+    "unflappable": {
+      "a": [
+        "excitable",
+        "flappable"
+      ]
+    },
+    "nonplussed": {
+      "v": [
+        "unperturbed",
+        "unfazed",
+        "composed"
+      ]
+    },
+    "ineffable": {
+      "a": [
+        "expressible",
+        "effable"
+      ]
+    },
+    "imperturbable": {
+      "a": [
+        "excitable",
+        "perturbable"
+      ]
+    },
+    "iridescent": {
+      "n": [
+        "dull",
+        "colorless",
+        "colourless"
+      ]
+    },
+    "disheveled": {
+      "v": [
+        "tidy",
+        "neat",
+        "kempt"
+      ]
+    },
+    "disgruntled": {
+      "a": [
+        "contented",
+        "satisfied",
+        "gruntled"
+      ]
+    },
+    "bigger": {
+      "a": [
+        "smaller"
+      ]
+    },
+    "farther": {
+      "a": [
+        "nearer"
+      ]
+    },
+    "farthest": {
+      "n": [
+        "nearest"
+      ]
+    },
+    "earlier": {
+      "a": [
+        "later"
+      ]
+    },
+    "earliest": {
+      "a": [
+        "latest"
+      ]
+    },
+    "bought": {
+      "v": [
+        "sold"
+      ]
+    },
+    "forgotten": {
+      "v": [
+        "remembered"
+      ]
+    },
+    "remembered": {
+      "v": [
+        "forgotten"
+      ]
+    },
+    "risen": {
+      "v": [
+        "fallen"
+      ]
+    },
+    "fallen": {
+      "v": [
+        "risen"
+      ]
+    },
+    "accepted": {
+      "a": [
+        "rejected"
+      ]
+    },
+    "rejected": {
+      "a": [
+        "accepted"
+      ]
+    },
+    "opened": {
+      "v": [
+        "closed"
+      ]
+    },
+    "winning": {
+      "v": [
+        "losing"
+      ]
+    },
+    "losing": {
+      "v": [
+        "winning"
+      ]
+    },
+    "in favor of": {
+      "x": [
+        "against"
+      ]
+    },
+    "at ease": {
+      "x": [
+        "ill at ease",
+        "uneasy"
+      ]
+    },
+    "in advance": {
+      "x": [
+        "afterward",
+        "afterwards",
+        "in arrears"
+      ]
+    },
+    "on purpose": {
+      "x": [
+        "by accident",
+        "accidentally"
+      ]
+    },
+    "by accident": {
+      "x": [
+        "on purpose",
+        "intentionally"
+      ]
+    },
+    "more or less": {
+      "x": [
+        "exactly",
+        "precisely"
+      ]
+    },
+    "well-known": {
+      "r": [
+        "unknown",
+        "little-known"
+      ]
+    },
+    "short-term": {
+      "a": [
+        "long-term"
+      ]
+    },
+    "high-risk": {
+      "a": [
+        "low-risk"
+      ]
+    },
+    "state-of-the-art": {
+      "n": [
+        "outdated",
+        "obsolete"
+      ]
+    },
+    "up-to-date": {
+      "a": [
+        "out-of-date",
+        "outdated"
+      ]
+    },
+    "open-minded": {
+      "a": [
+        "closed-minded"
+      ]
+    },
+    "selfless": {
+      "a": [
+        "selfish",
+        "egoistic"
+      ]
+    },
+    "above board": {
+      "x": [
+        "underhanded",
+        "dishonest"
+      ]
+    },
+    "inside out": {
+      "x": [
+        "outside in",
+        "right side out"
+      ]
+    },
+    "accrete": {
+      "v": [
+        "erode",
+        "diminish"
+      ]
+    },
+    "acquiesce": {
+      "v": [
+        "resist",
+        "dissent",
+        "protest"
+      ]
+    },
+    "aggrandize": {
+      "v": [
+        "diminish",
+        "belittle"
+      ]
+    },
+    "ambivalent": {
+      "a": [
+        "decisive",
+        "certain",
+        "unambivalent"
+      ]
+    },
+    "anachronism": {
+      "n": [
+        "modernity",
+        "innovation"
+      ]
+    },
+    "antithetical": {
+      "a": [
+        "similar",
+        "compatible"
+      ]
+    },
+    "avarice": {
+      "n": [
+        "generosity",
+        "liberality"
+      ]
+    },
+    "candor": {
+      "n": [
+        "dishonesty",
+        "deceit",
+        "disingenuousness"
+      ]
+    },
+    "censure": {
+      "v": [
+        "praise",
+        "commend"
+      ],
+      "n": [
+        "praise",
+        "approval"
+      ]
+    },
+    "coalesce": {
+      "v": [
+        "separate",
+        "disperse"
+      ]
+    },
+    "comity": {
+      "n": [
+        "hostility",
+        "discord"
+      ]
+    },
+    "concord": {
+      "n": [
+        "discord",
+        "disagreement"
+      ]
+    },
+    "constrict": {
+      "v": [
+        "dilate",
+        "expand"
+      ]
+    },
+    "contiguous": {
+      "a": [
+        "noncontiguous",
+        "separate"
+      ]
+    },
+    "convivial": {
+      "a": [
+        "unfriendly",
+        "unsociable"
+      ]
+    },
+    "demure": {
+      "a": [
+        "bold",
+        "immodest"
+      ]
+    },
+    "desiccate": {
+      "v": [
+        "moisten",
+        "hydrate"
+      ]
+    },
+    "efface": {
+      "v": [
+        "restore",
+        "emphasize",
+        "preserve"
+      ]
+    },
+    "emaciated": {
+      "a": [
+        "obese",
+        "fat",
+        "plump"
+      ]
+    },
+    "enervate": {
+      "v": [
+        "energize",
+        "invigorate",
+        "strengthen"
+      ]
+    },
+    "exacerbation": {
+      "n": [
+        "alleviation",
+        "improvement"
+      ]
+    },
+    "extol": {
+      "v": [
+        "criticize",
+        "condemn",
+        "decry"
+      ]
+    },
+    "fortitude": {
+      "n": [
+        "cowardice",
+        "weakness"
+      ]
+    },
+    "imminent": {
+      "a": [
+        "distant",
+        "remote"
+      ]
+    },
+    "impetuous": {
+      "a": [
+        "cautious",
+        "deliberate"
+      ]
+    },
+    "inchoate": {
+      "v": [
+        "developed",
+        "mature",
+        "complete"
+      ]
+    },
+    "insouciant": {
+      "a": [
+        "concerned",
+        "anxious"
+      ]
+    },
+    "invigorate": {
+      "v": [
+        "enervate",
+        "weaken",
+        "debilitate"
+      ]
+    },
+    "jejune": {
+      "n": [
+        "interesting",
+        "sophisticated",
+        "mature"
+      ]
+    },
+    "opprobrium": {
+      "n": [
+        "praise",
+        "approval",
+        "approbation"
+      ]
+    },
+    "perpetual": {
+      "a": [
+        "temporary",
+        "intermittent"
+      ]
+    },
+    "probity": {
+      "n": [
+        "dishonesty",
+        "corruption"
+      ]
+    },
+    "rectitude": {
+      "n": [
+        "dishonesty",
+        "immorality"
+      ]
+    },
+    "rescind": {
+      "v": [
+        "enact",
+        "institute",
+        "ratify"
+      ]
+    },
+    "satiated": {
+      "a": [
+        "hungry",
+        "unsatisfied"
+      ]
+    },
+    "turgid": {
+      "n": [
+        "concise",
+        "plain",
+        "deflated"
+      ]
+    },
+    "expanding": {
+      "v": [
+        "contracting"
+      ]
+    },
+    "forgot": {
+      "v": [
+        "remembered"
+      ]
+    },
+    "more careful": {
+      "x": [
+        "less careful"
+      ]
+    },
+    "least useful": {
+      "x": [
+        "most useful"
+      ]
+    },
+    "ill-informed": {
+      "a": [
+        "well-informed",
+        "informed"
+      ]
+    }
+  },
+  "phrases": {
+    "age down": [
+      "grow up"
+    ],
+    "aging down": [
+      "aging up"
+    ],
+    "aging up": [
+      "aging down"
+    ],
+    "bring in": [
+      "take away"
+    ],
+    "check in": [
+      "check out"
+    ],
+    "check out": [
+      "check in"
+    ],
+    "come in": [
+      "go out"
+    ],
+    "cool down": [
+      "warm up"
+    ],
+    "fall asleep": [
+      "wake up"
+    ],
+    "get up": [
+      "lie down"
+    ],
+    "go down": [
+      "go up"
+    ],
+    "go out": [
+      "come in"
+    ],
+    "go up": [
+      "go down"
+    ],
+    "grow up": [
+      "age down"
+    ],
+    "hand in": [
+      "hand out"
+    ],
+    "hand out": [
+      "hand in"
+    ],
+    "lie down": [
+      "get up"
+    ],
+    "log in": [
+      "log out"
+    ],
+    "log off": [
+      "log on"
+    ],
+    "log on": [
+      "log off"
+    ],
+    "log out": [
+      "log in"
+    ],
+    "move in": [
+      "move out"
+    ],
+    "move out": [
+      "move in"
+    ],
+    "pick up": [
+      "put down",
+      "drop"
+    ],
+    "plug in": [
+      "unplug"
+    ],
+    "power up": [
+      "shut down"
+    ],
+    "put down": [
+      "pick up"
+    ],
+    "put in": [
+      "take out"
+    ],
+    "put on": [
+      "take off"
+    ],
+    "shut down": [
+      "start up"
+    ],
+    "sign in": [
+      "sign out"
+    ],
+    "sign out": [
+      "sign in"
+    ],
+    "sit down": [
+      "stand up"
+    ],
+    "slow down": [
+      "speed up"
+    ],
+    "speed up": [
+      "slow down"
+    ],
+    "stand up": [
+      "sit down"
+    ],
+    "start up": [
+      "shut down"
+    ],
+    "switch off": [
+      "switch on"
+    ],
+    "switch on": [
+      "switch off"
+    ],
+    "take away": [
+      "bring in"
+    ],
+    "take off": [
+      "put on"
+    ],
+    "take out": [
+      "put in"
+    ],
+    "turn off": [
+      "turn on"
+    ],
+    "turn on": [
+      "turn off"
+    ],
+    "unplug": [
+      "plug in"
+    ],
+    "wake up": [
+      "fall asleep"
+    ],
+    "warm up": [
+      "cool down"
+    ],
+    "live-fire": [
+      "dry-run"
+    ],
+    "dry-run": [
+      "live-fire"
+    ],
+    "live fire": [
+      "dry run"
+    ],
+    "dry run": [
+      "live fire"
+    ],
+    "red-team": [
+      "blue-team"
+    ],
+    "blue-team": [
+      "red-team"
+    ],
+    "red team": [
+      "blue team"
+    ],
+    "blue team": [
+      "red team"
+    ],
+    "loses one circle behind": [
+      "gains one circle forward"
+    ],
+    "gains one circle forward": [
+      "loses one circle behind"
+    ],
+    "what it is": [
+      "what it isn't"
+    ],
+    "what it isn't": [
+      "what it is"
+    ],
+    "fake heal": [
+      "real harm"
+    ],
+    "real harm": [
+      "fake heal"
+    ],
+    "keep an eye on": [
+      "lose track of"
+    ],
+    "lose track of": [
+      "keep an eye on"
+    ]
+  },
+  "idioms": [
+    "a blessing in disguise",
+    "add fuel to the fire",
+    "back to the drawing board",
+    "barking up the wrong tree",
+    "beat around the bush",
+    "best of both worlds",
+    "bite off more than you can chew",
+    "bite the bullet",
+    "break a leg",
+    "burn the midnight oil",
+    "by the skin of your teeth",
+    "call it a day",
+    "cost an arm and a leg",
+    "cry over spilled milk",
+    "cut corners",
+    "down to the wire",
+    "draw the line",
+    "drop in the bucket",
+    "eleventh hour",
+    "fly off the handle",
+    "get cold feet",
+    "get off on the wrong foot",
+    "go the extra mile",
+    "got cold feet",
+    "happy as a clam",
+    "head in the clouds",
+    "hit the nail on the head",
+    "hit the road",
+    "hit the sack",
+    "hold your horses",
+    "hot under the collar",
+    "in the same boat",
+    "jump on the bandwagon",
+    "kick the bucket",
+    "kicked the bucket",
+    "leave no stone unturned",
+    "let sleeping dogs lie",
+    "let the cat out of the bag",
+    "make a long story short",
+    "miss the boat",
+    "no pain no gain",
+    "off the hook",
+    "on cloud nine",
+    "on thin ice",
+    "once in a blue moon",
+    "out of the blue",
+    "pass the buck",
+    "piece of cake",
+    "pull someone's leg",
+    "pull yourself together",
+    "rain cats and dogs",
+    "rain on someone's parade",
+    "raining cats and dogs",
+    "rains cats and dogs",
+    "rise and shine",
+    "save for a rainy day",
+    "see eye to eye",
+    "sit on the fence",
+    "speak of the devil",
+    "spill the beans",
+    "spilled the beans",
+    "take it with a grain of salt",
+    "the ball is in your court",
+    "the last straw",
+    "through thick and thin",
+    "throw under the bus",
+    "tip of the iceberg",
+    "under the weather",
+    "when pigs fly",
+    "whole nine yards",
+    "wild goose chase",
+    "keep an eye out",
+    "kept an eye out",
+    "keep her eyes open",
+    "keep his eyes open",
+    "keep their eyes open",
+    "keep my eyes open",
+    "keep your eyes open",
+    "chip on someone's shoulder",
+    "break the ice",
+    "burn someone's bridges",
+    "bite the dust",
+    "bury the hatchet",
+    "give the cold shoulder",
+    "heart of gold",
+    "in hot water",
+    "between a rock and a hard place",
+    "fish to fry",
+    "butterflies in someone's stomach",
+    "silver spoon in someone's mouth",
+    "see the light",
+    "put all one's eggs in one basket"
+  ],
+  "bounded": {
+    "absent": "present",
+    "alive": "dead",
+    "asleep": "awake",
+    "awake": "asleep",
+    "closed": "open",
+    "dead": "alive",
+    "married": "single",
+    "off": "on",
+    "on": "off",
+    "open": "closed",
+    "present": "absent",
+    "single": "married"
+  },
+  "blocked": [
+    "calm"
+  ]
+}

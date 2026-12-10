@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Jebe Word — Debug mesin</title>
+    <link rel="icon" href="/favicon.svg" />
+    <style>
+      body { max-width: 64rem; margin: 2rem auto; padding: 0 1rem; font: 1rem/1.6 system-ui, sans-serif; color: #172d44; background: #f4f7fa; }
+      textarea, select, button { box-sizing: border-box; max-width: 100%; font: inherit; padding: .6rem; }
+      textarea { display: block; width: 100%; min-height: 8rem; }
+      button { min-height: 44px; cursor: pointer; }
+      label { display: block; margin-top: 1rem; }
+      table { width: 100%; border-collapse: collapse; background: white; }
+      th, td { padding: .5rem; text-align: left; border: 1px solid #bdcbd8; overflow-wrap: anywhere; }
+      pre { white-space: pre-wrap; overflow-wrap: anywhere; background: white; padding: 1rem; }
+      :focus-visible { outline: 3px solid #1260aa; outline-offset: 3px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a href="./">Kembali ke penerjemah</a>
+      <h1>Debug mesin</h1>
+      <p>Lihat kata yang diubah, sumber antonim, dan alasan keputusan. Teks diproses di browser.</p>
+      <form id="debugForm">
+        <label for="debugMode">Mode</label>
+        <select id="debugMode"><option value="sentence">Kalimat</option><option value="word">Kata</option></select>
+        <label for="debugInput">Teks bahasa Inggris (maksimal 10.000 karakter)</label>
+        <textarea id="debugInput" maxlength="10000" required>She is happy because she won.</textarea>
+        <button id="debugRun" type="submit">Periksa aturan</button>
+      </form>
+      <p id="debugStatus" role="status" aria-live="polite"></p>
+      <section id="debugResult" hidden aria-label="Hasil pemeriksaan">
+        <h2>Hasil</h2><pre id="debugOutput"></pre>
+        <p id="debugConfidence"></p><p id="debugAlternatives"></p><p id="debugNote"></p>
+        <h2>Perubahan</h2>
+        <table><caption>Kata atau frasa sebelum dan sesudah diubah</caption><thead><tr><th scope="col">Sebelum</th><th scope="col">Sesudah</th><th scope="col">Sumber</th></tr></thead><tbody id="debugChanges"></tbody></table>
+        <h2>Keputusan aturan dan tiap kata</h2>
+        <table><caption>Urutan aturan lalu rincian kata</caption><thead><tr><th scope="col">Kata / frasa</th><th scope="col">Keputusan</th><th scope="col">Alasan</th></tr></thead><tbody id="debugDecisions"></tbody></table>
+        <details><summary>Data hasil lengkap (JSON)</summary><pre id="debugJson"></pre></details>
+      </section>
+    </main>
+    <noscript>Aktifkan JavaScript untuk menjalankan pemeriksaan lokal.</noscript>
+    <script type="module" src="/src/ui/debug.ts"></script>
+  </body>
+</html>

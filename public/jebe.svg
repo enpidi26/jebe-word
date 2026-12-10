@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" fill="none">
+  <defs>
+    <radialGradient id="body" cx="0" cy="0" r="1" gradientTransform="translate(125 89) rotate(61) scale(200 180)" gradientUnits="userSpaceOnUse"><stop stop-color="#96B8FF"/><stop offset=".4" stop-color="#638AF4"/><stop offset=".82" stop-color="#4D72E6"/><stop offset="1" stop-color="#385ACC"/></radialGradient>
+    <linearGradient id="limbs" x1="160" y1="163" x2="160" y2="274" gradientUnits="userSpaceOnUse"><stop stop-color="#7599F9"/><stop offset="1" stop-color="#3C5DCB"/></linearGradient>
+    <linearGradient id="eye" x1="140" y1="90" x2="140" y2="162" gradientUnits="userSpaceOnUse"><stop stop-color="white"/><stop offset="1" stop-color="#E3EDFF"/></linearGradient>
+    <linearGradient id="shine" x1="112" y1="57" x2="168" y2="152" gradientUnits="userSpaceOnUse"><stop stop-color="white" stop-opacity=".34"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  </defs>
+  <ellipse cx="161" cy="279" rx="86" ry="10" fill="#4269CE" opacity=".14"/>
+  <ellipse cx="124" cy="259" rx="19" ry="18" fill="url(#limbs)" transform="rotate(9 124 259)"/>
+  <ellipse cx="201" cy="259" rx="19" ry="18" fill="url(#limbs)" transform="rotate(-9 201 259)"/>
+  <path d="M83 166c-13-5-29 8-30 25-1 14 14 19 24 10l18-18-12-17Z" fill="url(#limbs)"/>
+  <path d="M237 164c14-3 27 11 28 27 0 15-14 19-25 10l-17-20 14-17Z" fill="url(#limbs)"/>
+  <path d="M104 72C86 68 79 49 91 37c13-14 32-1 42 13 17-5 37-5 54 0 11-17 29-24 41-12 13 13 6 30-4 38 19 27 30 80 29 127 0 30-21 49-50 50h-87c-29-1-50-18-49-48 2-50 16-105 37-133Z" fill="url(#body)"/>
+  <path d="M101 60c-7-2-10-12-5-16 6-5 16 0 24 9-7 1-13 4-19 7Zm96-7c8-10 18-15 24-9 5 5 2 13-4 17-6-4-13-6-20-8Z" fill="#87A6FF" opacity=".65"/>
+  <path d="M97 103c7-26 28-40 57-43 26-4 45 1 58 11-29-9-50-6-71 6-22 12-35 25-44 41v-15Z" fill="url(#shine)"/>
+  <ellipse cx="124" cy="124" rx="30" ry="38" transform="rotate(9 124 124)" fill="#3B61D3" opacity=".3"/>
+  <ellipse cx="194" cy="124" rx="30" ry="38" transform="rotate(-9 194 124)" fill="#3B61D3" opacity=".3"/>
+  <ellipse cx="123" cy="120" rx="29" ry="37" transform="rotate(9 123 120)" fill="url(#eye)"/>
+  <ellipse cx="195" cy="120" rx="29" ry="37" transform="rotate(-9 195 120)" fill="url(#eye)"/>
+  <ellipse cx="134" cy="129" rx="17" ry="23" transform="rotate(8 134 129)" fill="#122453"/>
+  <ellipse cx="184" cy="129" rx="17" ry="23" transform="rotate(-8 184 129)" fill="#122453"/>
+  <ellipse cx="139" cy="116" rx="7" ry="8" fill="white"/>
+  <ellipse cx="190" cy="116" rx="7" ry="8" fill="white"/>
+  <circle cx="127" cy="140" r="3" fill="#A9CFFF"/>
+  <circle cx="177" cy="140" r="3" fill="#A9CFFF"/>
+  <ellipse cx="100" cy="164" rx="12" ry="6" fill="#B7CEFF" opacity=".42"/>
+  <ellipse cx="217" cy="164" rx="12" ry="6" fill="#B7CEFF" opacity=".42"/>
+  <path d="M148 164c6 9 17 9 23 0" stroke="#223C86" stroke-width="4" stroke-linecap="round"/>
+  <path d="M111 233c27 10 64 14 97 2" stroke="#A8C3FF" stroke-opacity=".18" stroke-width="3" stroke-linecap="round"/>
+</svg>

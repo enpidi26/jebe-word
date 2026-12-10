@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jebe Word — Opposite Word Translator</title>
+    <meta name="description" content="Find English antonyms and flip supported sentence patterns with Jebe Word. Private, browser-based language tools with no AI API." />
+    <meta name="theme-color" content="#eff3f6" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#workspace">Skip to translator</a>
+    <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h16m-4-4 4 4-4 4M20 16H4m4-4-4 4 4 4" /></symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z" /></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v15M3 4.5c3-1 6-.5 9 1.5 3-2 6-2.5 9-1.5v14c-3-1-6-.5-9 1.5-3-2-6-2.5-9-1.5v-14Z" /></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3" /><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" /></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="3" /><path d="M15 8V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v7a3 3 0 0 0 3 3h2" /></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m8 10 4 4 4-4" /></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" /><ellipse cx="12" cy="12" rx="4" ry="9" /><path d="M3 12h18" /></symbol>
+    </svg>
+
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Jebe Word home">
+          <span>jebe word<span class="brand-dot">.</span></span>
+        </a>
+        <a class="guide-link" href="#how">How it works <svg class="icon" aria-hidden="true"><use href="#i-chevron" /></svg></a>
+      </header>
+
+      <main id="top">
+        <div class="dashboard">
+          <section class="buddy-card" aria-label="Meet Jebe, your word buddy">
+            <div class="window-light" aria-hidden="true"></div>
+            <p class="speech-bubble">Hi, I’m Jebe.<br /><strong>Let’s flip a few words!</strong></p>
+            <svg class="scene-star star-one" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 5 15 15 5-15 5-5 15-5-15L0 20l15-5Z" /></svg>
+            <svg class="scene-star star-two" viewBox="0 0 40 40" aria-hidden="true"><path d="m20 0 5 15 15 5-15 5-5 15-5-15L0 20l15-5Z" /></svg>
+            <div class="pedestal" aria-hidden="true"></div>
+            <img class="mascot" src="/jebe.svg" width="320" height="300" alt="Jebe, a little blue creature with big curious eyes and a smile" />
+          </section>
+
+          <section class="workspace" id="workspace" tabindex="-1" aria-labelledby="hero-title">
+            <div class="input-card">
+              <div class="card-heading"><h1 id="hero-title">Opposite translator</h1><span class="language">Beta · English</span></div>
+              <div class="segmented" role="group" aria-label="Translation mode">
+                <button class="segment is-active" type="button" data-mode="word" aria-pressed="true"><span aria-hidden="true">Aa</span> A word</button>
+                <button class="segment" type="button" data-mode="sentence" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg> A sentence</button>
+              </div>
+              <p class="mode-hint" id="modeHint">English antonyms. Multiple meanings are flagged.</p>
+              <div class="field-heading"><label for="source">Your text</label><button class="quiet-button" id="clear" type="button" disabled>Clear</button></div>
+              <textarea id="source" rows="3" maxlength="10000" spellcheck="false" placeholder="A word, like happy…" aria-describedby="modeHint charCount inputError"></textarea>
+              <p class="input-error" id="inputError" role="alert" hidden></p>
+              <div class="input-meta"><span id="charCount">0 / 10,000</span><span class="keyboard-hint"><kbd>Ctrl</kbd> + <kbd>Enter</kbd> to flip</span></div>
+              <button class="btn-primary" id="flip" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#i-swap" /></svg><span>Flip my text</span></button>
+              <button class="quiet-button cancel-button" id="cancel" type="button" hidden>Cancel processing</button>
+              <p class="sr-only" id="status" role="status" aria-atomic="true"></p>
+            </div>
+
+            <div class="result-card">
+              <div class="card-heading"><h2 id="outputLabel">Suggested opposite</h2><button class="copy-button" id="copy" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#i-copy" /></svg> Copy</button></div>
+              <div class="output-body" role="region" aria-labelledby="outputLabel">
+                <div class="empty-state" id="emptyState"><span class="empty-icon"><svg class="icon" aria-hidden="true"><use href="#i-sparkle" /></svg></span><p>Your opposite will appear here.</p></div>
+                <p class="output-text" id="outputText" hidden></p>
+              </div>
+              <p class="result-note" id="resultNote" hidden></p>
+              <div class="choices" id="choices" role="group" aria-label="Choose an opposite for your intended meaning" hidden></div>
+              <div class="result-foot"><span id="flipCount">Waiting for your words</span><button class="quiet-button swap-button" id="swap" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#i-swap" /></svg> Swap sides</button></div>
+            </div>
+            <p class="privacy-note"><svg class="icon" aria-hidden="true"><use href="#i-lock" /></svg> Your text stays in your browser.</p>
+          </section>
+        </div>
+
+        <section class="guide" id="how" aria-label="How Jebe Word works">
+          <details>
+            <summary><span><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg> How Jebe Word works</span><svg class="icon guide-chevron" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+            <ol class="guide-steps"><li><strong>Enter English text</strong><p>Choose a word or phrase, or sentence mode for up to 10,000 characters. Enter text to enable Flip my text.</p></li><li><strong>Give it a flip</strong><p>WordNet antonyms and local rules handle supported patterns. Ambiguous words offer choices. Highlighted sentences stay unchanged.</p></li><li><strong>Check the meaning</strong><p>Antonym substitutions and negation changes are labeled separately. Review names, dates and context before copying. No text is uploaded.</p></li></ol>
+            <p class="guide-disclaimer">This is a rule-based English tool, not a guarantee of an exact opposite for every sentence. Conditions, questions, coordinated clauses and ambiguous negation may stay unchanged. Language tools download on first use; no AI API or backend is required.</p>
+            <p class="guide-disclaimer">Antonym data adapted from <a href="https://github.com/globalwordnet/english-wordnet/releases/tag/2025-edition">Open English WordNet 2025</a> and Princeton WordNet. <a href="/licenses/OEWN-LICENSE.txt">CC BY 4.0 attribution and license</a> · <a href="/licenses/WNDB-LICENSE.txt">WordNet License</a>. Adaptation: direct antonym relations extracted, lowercased and grouped by part of speech. NLP: <a href="https://github.com/spencermountain/compromise">Compromise</a>, efrt and suffix-thumb (<a href="/licenses/NLP-MIT-LICENSE.txt">MIT License</a>).</p>
+          </details>
+        </section>
+      </main>
+    </div>
+    <noscript><p class="no-script">Jebe Word needs JavaScript to process text in your browser. Enable JavaScript and reload this page.</p></noscript>
+    <p class="toast" id="toast" role="status" aria-live="polite"></p>
+    <script type="module" src="/src/ui/main.ts"></script>
+  </body>
+</html>

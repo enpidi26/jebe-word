@@ -1,0 +1,117 @@
+async (page) => {
+  const assert = (condition, message) => { if (!condition) throw new Error(message); };
+  // A fresh context keeps the check independent of mocks or routes left by other checks.
+  const context = await page.context().browser().newContext();
+  page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
+  await page.setViewportSize({ width: 1280, height: 1000 });
+  const base = 'http://localhost:4173/';
+  await page.goto(base);
+  await page.locator('.mascot').waitFor({ state: 'visible' });
+  assert(await page.locator('.mascot').evaluate(img => img.complete && img.naturalWidth > 0), 'Mascot did not load');
+  assert(await page.locator('.brand img').count() === 0, 'Navbar should use text branding only');
+  assert(await page.locator('.workspace-heading').count() === 0, 'Standalone hero should be removed');
+  assert(await page.locator('.input-card h1').textContent() === 'Opposite translator', 'Compact form heading missing');
+  assert(await page.locator('.brand').getAttribute('aria-label') === 'Jebe Word home', 'Brand name mismatch');
+  assert((await page.title()).startsWith('Jebe Word'), 'Page title mismatch');
+  assert(await page.locator('#examples, [href="#examples"]').count() === 0, 'Examples should be removed');
+  await page.evaluate(() => document.fonts.ready);
+  assert(await page.evaluate(() => [...document.fonts].some(font => font.family === 'DM Sans' && font.status === 'loaded')), 'DM Sans did not load');
+  const textStyles = await page.evaluate(() => ['.card-heading h2', '.segment', '.quiet-button', '.empty-state p', '.privacy-note'].map(selector => {
+    const style = getComputedStyle(document.querySelector(selector));
+    return { selector, size: parseFloat(style.fontSize), weight: parseFloat(style.fontWeight) };
+  }));
+  for (const style of textStyles) assert(style.size >= 14 && style.weight >= 500, `Text too small or light: ${JSON.stringify(style)}`);
+  assert(await page.locator('#flip').isDisabled(), 'Empty input should disable flip');
+  assert(await page.locator('#copy').isDisabled(), 'Empty result should disable copy');
+  await page.locator('#source').fill('HAPPY!');
+  assert(await page.locator('#emptyState').isVisible(), 'Result must wait for explicit flip');
+  await page.locator('#flip').click();
+  await page.locator('#outputText').waitFor({ state: 'visible' });
+  assert(await page.locator('#outputText').textContent() === 'SAD!', 'Word flip failed');
+  assert(await page.locator('#flipCount').textContent() === '1 word changed', 'Flip count failed');
+  assert((await page.locator('#resultNote').textContent()).includes('antonym substitution'), 'Missing method label');
+
+  await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.locator('#copy').click();
+  await page.waitForFunction(() => document.querySelector('#toast').textContent === 'Copied to clipboard');
+  assert(await page.evaluate(() => navigator.clipboard.readText()) === 'SAD!', 'Clipboard mismatch');
+  await page.evaluate(() => { navigator.clipboard.writeText = async () => { throw new Error('Clipboard denied'); }; });
+  await page.locator('#copy').click();
+  await page.waitForFunction(() => document.querySelector('#toast').textContent.startsWith('Copy unavailable.'));
+  assert(await page.evaluate(() => getSelection().toString()) === 'SAD!', 'Copy failure must leave selectable text');
+  await page.locator('#swap').click();
+  assert(await page.locator('#source').inputValue() === 'SAD!', 'Swap input failed');
+  assert(await page.locator('#outputText').textContent() === 'HAPPY!', 'Swap output failed');
+
+  await page.locator('#source').fill('<img src=x onerror=alert(1)>');
+  assert(await page.locator('#copy').isDisabled(), 'Edited input left a stale result');
+  await page.locator('#source').press('Control+Enter');
+  await page.locator('#outputText').waitFor({ state: 'visible' });
+  assert(await page.locator('#outputText img').count() === 0, 'Output must remain plain text');
+  await page.locator('#clear').click();
+  assert(await page.locator('#source').inputValue() === '', 'Clear failed');
+  assert(await page.locator('#emptyState').isVisible(), 'Empty state did not return');
+  assert(await page.locator('#clear').isDisabled(), 'Clear stayed enabled');
+  await page.locator('#source').fill('light');
+  await page.locator('#flip').click();
+  await page.locator('#outputText').waitFor({ state: 'visible' });
+  assert(await page.locator('#copy').isDisabled(), 'Ambiguous original should not be offered as a changed result');
+  await page.getByRole('button', { name: 'Use dark as the opposite', exact: true }).click();
+  assert(await page.locator('#outputText').textContent() === 'dark', 'Sense selection failed');
+  assert(!await page.locator('#copy').isDisabled(), 'Selected opposite should enable copy');
+
+  await page.locator('[data-mode="sentence"].segment').click();
+  assert(await page.locator('[data-mode="sentence"].segment').getAttribute('aria-pressed') === 'true', 'Mode not selected');
+  await page.locator('#source').fill('She doesn’t like this idea. I am happy today.');
+  await page.locator('#flip').click();
+  await page.locator('#outputText').waitFor({ state: 'visible' });
+  assert(await page.locator('#outputText').textContent() === 'She likes this idea. I am sad today.', 'Sentence NLP failed');
+  await page.locator('#source').fill('Alice is happy. If Bob wins, she will celebrate.');
+  await page.locator('#flip').click();
+  await page.locator('#outputText').waitFor({ state: 'visible' });
+  assert(await page.locator('#outputText').textContent() === 'Alice is sad. If Bob wins, she will celebrate.', 'Partial result failed');
+  assert(await page.locator('#outputText mark').count() === 1, 'Unsupported sentence should be highlighted');
+  assert((await page.locator('#resultNote').textContent()).includes('left unchanged'), 'Missing limitation notice');
+  assert((await page.locator('#flipCount').textContent()).includes('1 unchanged'), 'Unchanged count missing');
+  await page.locator('#source').fill(' '.repeat(10));
+  assert(await page.locator('#flip').isDisabled(), 'Whitespace should disable flip');
+  await page.locator('#clear').click();
+
+  for (const width of [320, 390, 768, 860, 1024, 1280]) {
+    await page.setViewportSize({ width, height: 950 });
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow at ${width}px`);
+    const action = page.locator('#flip');
+    assert(await action.evaluate(el => el.getBoundingClientRect().height >= 44), 'Primary hit target too small');
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.evaluate(() => document.documentElement.style.fontSize = '200%');
+  assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Overflow with enlarged text');
+  assert(await page.evaluate(() => document.querySelector('.speech-bubble').getBoundingClientRect().bottom <= document.querySelector('.buddy-card').getBoundingClientRect().bottom), 'Enlarged speech text clipped');
+  await page.evaluate(() => document.documentElement.style.fontSize = '');
+  const longText = "Alice works in London today. The bag was heavy. She doesn't like this idea. ".repeat(100);
+  await page.locator('#source').fill(longText);
+  await page.locator('#flip').click();
+  await page.locator('#outputText').waitFor({ state: 'visible' });
+  assert(await page.locator('#flipCount').textContent() === '300 sentences changed', 'Long paragraph failed');
+  await page.locator('#flip').click();
+  await page.locator('#cancel').click();
+  assert(await page.locator('#emptyState').isVisible(), 'Cancel during processing failed');
+  assert(await page.locator('#source').inputValue() === longText, 'Cancel lost input');
+  await page.locator('#source').fill('I am happy today.');
+  await page.locator('#flip').click();
+  await page.locator('#outputText').waitFor({ state: 'visible' });
+  assert(await page.locator('#outputText').textContent() === 'I am sad today.', 'Cancelled work overwrote the next result');
+  assert(await page.locator('#source').getAttribute('maxlength') === '10000', 'Long input limit missing');
+  await page.locator('#clear').click();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.locator('.guide-link').click();
+  assert(await page.locator('.guide details').evaluate(el => el.open), 'Guide link should open guide');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  assert(await page.locator('.toast').evaluate(el => getComputedStyle(el).transitionDuration) === '0s', 'Reduced motion ignored');
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  assert(errors.length === 0, errors.join('\n'));
+  await context.close();
+  return { passed: true, checks: 'Text branding, compact heading, readability, word and sentence flips, 7,600-character paragraph, cancellation, partial results, clear, copy, swap, safe text, guide, reduced motion, 6 viewport widths, enlarged text' };
+}

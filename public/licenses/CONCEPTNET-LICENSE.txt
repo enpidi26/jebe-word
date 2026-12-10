@@ -1,0 +1,11 @@
+ConceptNet 5.7 assertion data used for the generated antonym_wiktionary.json
+gap-fill source is licensed under the Creative Commons Attribution-ShareAlike
+4.0 International License (CC BY-SA 4.0).
+
+https://conceptnet.io
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Most English /r/Antonym edges originate from the English Wiktionary, whose
+text is itself licensed CC BY-SA 4.0. Extracted via ConceptNet's wikiparsec
+pipeline. Regenerate with scripts/build_sources.mjs; see the license field
+inside antonym_wiktionary.json for the exact provenance of each build.
